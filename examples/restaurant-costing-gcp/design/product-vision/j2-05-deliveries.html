@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 2: the day's deliveries | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html" aria-current="page">Deliveries</a><a href="j3-01-supplier.html">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 2, page 6 of 7</p>
+  <div class="scene">The bad morning. Imagine Callum was in a rush on Thursday 10 December and tapped "Nothing different today" without looking at the tubs. Dani looks at the Deliveries tab before lunch service, at 11:15.</div>
+  <h1>Deliveries: Thursday 10 December</h1>
+
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Supplier</th><th scope="col">Booked in</th><th scope="col">Anything different?</th><th scope="col">Action</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Penmoor Fish<br><span class="small">handwritten note, no product codes</span></th><td>06:55, booked in by Callum Reyes</td><td><span class="flag flag-none"><span aria-hidden="true">&#9675;</span> Nothing marked</span></td><td><a class="btn btn-quiet" href="j2-06-fishmonger.html">Mark one late</a></td></tr>
+      <tr class="hl"><th scope="row">Westmoor Foodservice<br><span class="small">5 lines in tubs, jars or tins asked about, with product codes</span></th><td>07:40, booked in by Callum Reyes</td><td><span class="flag flag-warn flag-none"><span aria-hidden="true">&#9675;</span> Nothing marked</span></td><td><a class="btn btn-primary" href="j2-02-marked.html">Mark one late</a></td></tr>
+      <tr><th scope="row">Greenway Veg</th><td>08:20, booked in by Callum Reyes</td><td><span class="flag flag-none"><span aria-hidden="true">&#9675;</span> Nothing marked</span></td><td><span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">Mark one late</button><span class="hint">Not clickable in this mock-up</span></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note note-warn">
+    <strong>What PrepLedger can and cannot know</strong>
+    PrepLedger only knows what it is told. "Nothing marked" means nobody said anything was different. It does not mean nothing was. If a tub looks different, mark it here, even hours later: the dishes using it will then show as unconfirmed.
+  </div>
+  <p class="small">Tapping "Mark one late" on Westmoor leads to the same marked screen as page 2, with the time it was marked late. A tub can be marked late at any time while it is still in use.</p>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> The Deliveries page, "Nothing marked" and marking late, as the second line of defence. Tom can say whether a chef would look at this page.</p>
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j2-06-fishmonger.html">Next: the fishmonger, with no product codes</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 2: different brand</span><a class="btn btn-tour" href="j2-06-fishmonger.html">Next step</a></div>
+</body>
+</html>

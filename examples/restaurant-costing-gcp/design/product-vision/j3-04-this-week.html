@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 3: this week, on the tablet | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html">Deliveries</a><a href="j3-01-supplier.html">Prices</a><a href="j3-04-this-week.html" aria-current="page">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 3, page 4 of 5</p>
+  <h1>This week: Monday 7 to Sunday 13 December</h1>
+  <div class="note note-warn">
+    <strong>Why</strong>
+    Unsalted butter is up 20% on the Westmoor invoice of 10 December: £60.00 to £72.00 a case, which is £6.00 to £7.20 a kg.
+  </div>
+  <p class="small">As Dani sees it on the tablet. Cream is back at £6.00, so only butter moved. <span class="guess">Guess: not yet agreed with Tom</span> The week running Monday to Sunday.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="label">RED: below target</div><div class="num">2 dishes</div><span class="flag flag-red"><span aria-hidden="true">&#9660;</span> RED</span><span class="small" style="display:block">1 newly red this week, 1 already red</span></div>
+    <div class="stat"><div class="label">Within 3 points of target</div><div class="num">1 dish</div><span class="flag flag-amber"><span aria-hidden="true">&#9670;</span> AMBER</span><span class="small" style="display:block">newly amber this week</span></div>
+    <div class="stat"><div class="label">Moved a little, still fine</div><div class="num">4 dishes</div></div>
+    <div class="stat"><div class="label">Did not change</div><div class="num">1 dish</div></div>
+  </div>
+
+  <h2>Changed because of this invoice: needs a look</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Dish</th><th scope="col" class="n">GP% before</th><th scope="col" class="n">GP% now</th><th scope="col">Flag</th><th scope="col" class="n">Cost per portion</th></tr></thead>
+    <tbody>
+      <tr class="hl"><th scope="row">Leek and cheddar tart, dressed leaves, chutney<br><span class="small">Target 70%. Butter in the batch: £2.16 to £2.59</span></th><td class="n num-sm">70.4%</td><td class="n num-sm">69.7%</td><td><span class="flag flag-red"><span aria-hidden="true">&#9660;</span> RED: newly below target</span><br><span class="small">was AMBER</span></td><td class="n">£2.22 to £2.27</td></tr>
+      <tr class="hl"><th scope="row">Sticky toffee pudding, butterscotch sauce, vanilla ice cream<br><span class="small">Target 70%. Butter in the batch: £2.88 to £3.46</span></th><td class="n num-sm">73.3%</td><td class="n num-sm">72.5%</td><td><span class="flag flag-amber"><span aria-hidden="true">&#9670;</span> AMBER: newly within 3 points</span><br><span class="small">was no flag</span></td><td class="n">£1.60 to £1.65</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Already red, not changed by this invoice</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Dish</th><th scope="col" class="n">GP% before</th><th scope="col" class="n">GP% now</th><th scope="col">Flag</th><th scope="col" class="n">Cost per portion</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Beer-battered haddock, chips, tartare sauce<br><span class="small">Target 70%. No butter in it, so this invoice did not touch it.</span></th><td class="n num-sm">66.0%</td><td class="n num-sm">66.0%</td><td><span class="flag flag-red"><span aria-hidden="true">&#9660;</span> RED: already below target before this invoice</span></td><td class="n">£4.68</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> How an already-red dish is shown, kept apart from the dishes that changed this week.</p>
+
+  <h2>Moved a little, still fine</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Dish</th><th scope="col" class="n">GP% before</th><th scope="col" class="n">GP% now</th><th scope="col">Flag</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Pan-roast hake, brown butter and capers, new potatoes</th><td class="n">75.1%</td><td class="n">74.7%</td><td><span class="flag flag-none">No flag</span></td></tr>
+      <tr><th scope="row">Mushrooms on sourdough, garlic butter</th><td class="n">77.1%</td><td class="n">76.6%</td><td><span class="flag flag-none">No flag</span></td></tr>
+      <tr><th scope="row">Roast squash, hazelnut and sage, goat's curd</th><td class="n">76.5%</td><td class="n">76.3%</td><td><span class="flag flag-none">No flag</span></td></tr>
+      <tr><th scope="row">Chocolate and almond torte</th><td class="n">76.3%</td><td class="n">76.0%</td><td><span class="flag flag-none">No flag</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h2>Did not change</h2>
+  <p>Prawn cocktail, Marie Rose sauce, brown bread (74.1%) uses no butter.</p>
+
+  <p class="small">Flags: RED is GP% below the dish's target. AMBER is from the target up to 3 points above it (70.0% to 73.0% for a 70% target). <span class="guess">Guess: not yet agreed with Tom</span> What goes on "this week", and how long a week's changes stay up.</p>
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j3-05-owner-phone.html">Next: what Ruth sees on her phone</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 3: invoice and butter</span><a class="btn btn-tour" href="j3-05-owner-phone.html">Next step</a></div>
+</body>
+</html>

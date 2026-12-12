@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4: add a phone booking</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; a phone booking &middot; front desk, phone ringing</span>
+  <a href="j4-4b-saved.html">Next: after saving &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html" aria-current="page">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Add a phone booking</h1>
+    <p>7 fields and a texts tick for a new patient, 4 fields for a patient already here</p>
+  </div>
+
+  <div class="box warn">
+    <span class="label">What this costs you</span>
+    <p><b>Book the patient in your records system first.</b> Then type the same booking here, either while she is still on the phone or right after the call. It is the same booking typed a second time. If you skip it, the patient gets no reminders and no link to her forms, and she will not show on the Today screen.</p>
+  </div>
+
+  <h2>1. Find the patient first</h2>
+  <div class="field"><label for="find">Search by name or phone</label><input id="find" type="text" value="Okonkwo"></div>
+  <div class="box" role="status">
+    <p><b>No patient called Okonkwo is here yet.</b> Add her as a new patient below (7 fields and the texts tick).</p>
+    <p class="small muted">If she were found, you would pick her. Her name, phone, email and texts choice would be filled in already, and you would enter only the 4 visit fields.</p>
+  </div>
+
+  <h2>2. The booking</h2>
+  <div class="two">
+    <div>
+      <div class="field"><label for="n">Name <span class="hint">Last, first</span></label><input id="n" type="text" value="Okonkwo, Grace"></div>
+      <div class="field"><label for="p">Mobile phone</label><input id="p" type="tel" value="330-555-0126"></div>
+      <div class="field"><label for="e">Email <span class="hint">Leave empty if she has none</span></label><input id="e" type="email" value="grace.okonkwo@example.com"></div>
+      <div class="field"><label for="t">With</label><select id="t"><option>Dana Okafor, PT, DPT</option><option>Luis Ferreira, PT</option></select></div>
+    </div>
+    <div>
+      <div class="field"><label for="d">First visit <span class="hint">Day and time</span></label><input id="d" type="text" value="Wed Jan 13, 2:00 PM"></div>
+      <div class="field"><label for="r">Days each week</label><select id="r"><option>Once a week, same day</option><option selected>Twice a week: Wed and Fri</option><option>Three times a week: Mon, Wed and Fri</option><option>Custom days (pick them below)</option><option>First visit only</option></select></div>
+      <fieldset>
+        <legend>Custom days <span class="hint">Used only when you pick "Custom days".</span></legend>
+        <label class="choice"><input type="checkbox"><span>Mon</span></label>
+        <label class="choice"><input type="checkbox"><span>Tue</span></label>
+        <label class="choice"><input type="checkbox"><span>Wed</span></label>
+        <label class="choice"><input type="checkbox"><span>Thu</span></label>
+        <label class="choice"><input type="checkbox"><span>Fri</span></label>
+      </fieldset>
+      <div class="field"><label for="w">For how many weeks</label><select id="w"><option>4 weeks</option><option selected>6 weeks (12 visits)</option><option>8 weeks</option><option>Another number</option></select></div>
+      <fieldset>
+        <legend>Texts</legend>
+        <label class="choice"><input type="checkbox"><span>She said yes to texts when I asked her on the phone. <span class="hint">Leave empty if she did not say yes. Then she gets email only, and no confirmation text is sent.</span></span></label>
+      </fieldset>
+    </div>
+  </div>
+  <a class="btn primary" href="j4-4b-saved.html">Save the phone booking</a>
+  <p class="small">After saving: if the box above is ticked, Clinic Booking sends her one confirmation text, then a reminder the afternoon before each visit. If it is not ticked, she gets an email and no text. A confirmation sent within a day of a visit replaces that visit's reminder.</p>
+
+  <div class="undecided"><strong>Not decided yet; ask a lawyer.</strong> Whether consent to texts taken by phone and ticked by the desk is enough, and what must be recorded. The better choice may be that the patient agrees herself, on the link to her forms, so the agreement is hers and is recorded with its time.</div>
+  <div class="undecided"><strong>Not decided yet</strong> Whether the records system stays the schedule (open question 4: replace, sit beside or connect). If the records system were connected to Clinic Booking this form would not exist. In this picture it does, and it is typing twice.</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 3: Today</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 3 &middot; Today &middot; front desk</span>
+  <a href="j3-u-stopped.html">Unhappy path: a "cancel" reply &rarr;</a>
+  <a href="j3-2-run.html">Next: a patient's run of visits &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html" aria-current="page">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Today: Tuesday, January 5, 2027</h1>
+    <p>7:30 AM &middot; phones just opened</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> That the front desk works at a desk computer is an assumption, not something Priya or a clinic has confirmed (open question 16: what the front desk uses). Every clinic-side page in this board is drawn at desk width because of it.</div>
+
+  <div class="box bad" role="region" aria-label="Needs you first">
+    <span class="label">Needs you first</span>
+    <p><b>Walter Pruitt replied "cancel" yesterday afternoon. His texts have stopped. His 11:00 visit is NOT changed.</b> Call him on 330-555-0163 to find out what he meant. <a href="j3-u-stopped.html">What to do</a></p>
+  </div>
+
+  <h2>Today's 7 visits at a glance</h2>
+  <div class="tiles" role="group" aria-label="Replies to the reminder: these four add up to 7, one for each visit">
+    <div class="tile"><span class="n">3</span>Confirmed</div>
+    <div class="tile"><span class="n">1</span>Can't make it</div>
+    <div class="tile"><span class="n">1</span>No answer</div>
+    <div class="tile alert"><span class="n">2</span>Texts stopped</div>
+  </div>
+  <p class="small">The four tiles above are replies: 3 + 1 + 1 + 2 = 7, one for each visit. Forms are counted separately, below.</p>
+  <div class="tiles" role="group" aria-label="Forms, counted apart from replies">
+    <div class="tile"><span class="n">1</span>Form not done<br><span class="small">Imani Cole, who is also counted as Confirmed above</span></div>
+  </div>
+
+  <table>
+    <caption>Visits today, in time order. Replies are to the reminder sent yesterday afternoon.</caption>
+    <thead><tr><th scope="col">Time</th><th scope="col">Patient</th><th scope="col">With</th><th scope="col">Visit</th><th scope="col">Reply</th><th scope="col">Form</th><th scope="col">At the desk</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">8:00 AM</th><td>Tom Brandt</td><td>Luis</td><td>6 of 12</td><td><span class="chip ok">Confirmed (C)</span></td><td><span class="chip plain">Not needed</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr class="soft"><th scope="row">8:00 AM</th><td>Imani Cole</td><td>Dana</td><td>Eval</td><td><span class="chip ok">Confirmed (C)</span></td><td><span class="chip todo">Form not done</span><br><span class="small"><b>Have a clipboard ready.</b> She was asked to arrive 15 minutes early, at 7:45.</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr><th scope="row">9:00 AM</th><td><a href="j3-2-run.html">Maya Lindqvist</a></td><td>Luis</td><td>Eval</td><td><span class="chip ok">Confirmed (C)</span></td><td><span class="chip done">Form done</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr><th scope="row">9:00 AM</th><td>Carla Nwosu</td><td>Dana</td><td>4 of 12</td><td><span class="chip stop">Texts stopped (STOP)</span></td><td><span class="chip plain">Not needed</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr><th scope="row">10:00 AM</th><td>Greg Halloran</td><td>Dana</td><td>7 of 10</td><td><span class="chip no">Can't make it (N)</span><br><span class="small">Visit NOT changed yet. The time is not free until you change it in your records system and here.</span></td><td><span class="chip plain">Not needed</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr class="flag"><th scope="row">11:00 AM</th><td>Walter Pruitt</td><td>Luis</td><td>3 of 8</td><td><span class="chip stop">Texts stopped (CANCEL)</span><br><span class="small"><b>Visit NOT changed.</b> <a href="j3-u-stopped.html">Call him</a></span></td><td><span class="chip plain">Not needed</span></td><td><span class="chip plain">Not yet</span></td></tr>
+      <tr><th scope="row">11:15 AM</th><td>Sofia Reyes-Moon</td><td>Dana</td><td>2 of 12</td><td><span class="chip wait">No answer</span><span class="btn secondary small-btn">Call Sofia <span class="nc">(not clickable in this mock-up)</span></span></td><td><span class="chip plain">Not needed</span></td><td><span class="chip plain">Not yet</span></td></tr>
+    </tbody>
+  </table>
+
+  <h2>What a visit's status can read</h2>
+  <p class="small muted">Each status has its own symbol and words, so no two look alike. A no-show and a late cancel are different things, and neither is the same as a visit canceled in time or moved.</p>
+  <ul class="timelist">
+    <li><span class="chip here">Arrived 7:52</span> After you press "Arrived" when the patient is at the desk (the button is not drawn in this picture).</li>
+    <li><span class="chip done">Came</span> <span class="chip stop">No-show</span> <span class="chip no">Late cancel</span> Marked after the visit. See <a href="j3-2-run.html">a patient's run of visits</a>.</li>
+    <li><span class="chip intime">Canceled in time</span> Canceled before the clinic's late-cancel line. Not a late cancel and not a no-show.</li>
+    <li><span class="chip moved">Moved</span> The visit now has another time. Not a cancel.</li>
+  </ul>
+  <table>
+    <caption>Two examples of visits that left today's list (they are not among the 7)</caption>
+    <thead><tr><th scope="col">Was</th><th scope="col">Patient</th><th scope="col">With</th><th scope="col">Status</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">2:00 PM</th><td>Hannah Whitfield</td><td>Luis</td><td><span class="chip intime">Canceled in time</span> Mon Jan 4, 9:10 AM</td></tr>
+      <tr><th scope="row">10:00 AM</th><td>Marcus Idowu</td><td>Dana</td><td><span class="chip moved">Moved</span> to Wed Jan 6, 11:00 AM</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Times still open for online requests</h2>
+  <p class="small muted">These are times the owner opened for online requests that nobody has asked for yet. They agree with the owner's weekly grid on <a href="j5-1-open-times.html">Open times</a>. This is <b>not</b> the clinic's schedule: the real openings are in the records system, which Clinic Booking cannot see, so a time shown here may already be taken by a phone booking.</p>
+  <table>
+    <thead><tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">With</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Wed Jan 6</th><td>8:00 AM</td><td>Dana</td></tr>
+      <tr><th scope="row">Wed Jan 6</th><td>1:00 PM</td><td>Luis</td></tr>
+      <tr><th scope="row">Thu Jan 7</th><td>10:00 AM</td><td>Dana</td></tr>
+    </tbody>
+  </table>
+
+  <div class="undecided"><strong>Not decided yet</strong> That the records system stays the schedule. It is the arrangement chosen for this mock-up, not a settled decision (open question 4: replace, sit beside or connect to the records system). So "open times" can only mean times opened for online requests (open question 6: which visits a patient can book online).</div>
+  <div class="undecided"><strong>Not decided yet</strong> The reminder pattern: the reply letters C and N, how many reminders go out and when. The wording follows the team's research on texting. Priya has not yet decided it (open question 9: reminders).</div>
+  <div class="undecided"><strong>Not decided yet</strong> Where this screen faces and who can see it. A screen in the front office may be seen by patients and visitors.</div>
+  <div class="review"><strong>What this screen shows, exactly.</strong> Each patient's name, the time, the therapist's first name, "Eval" or the visit number (like "3 of 8"), the patient's reply to the reminder (or that texts stopped), whether the intake form is done, and whether the patient has arrived. The box at the top also shows one patient's phone number. It shows no reason for a visit, no health answers and no insurance. The desk sees only whether the form is done, not what is in it. Whether names on a screen others can see are acceptable is to be reviewed for privacy and security before it is built.</div>
+
+  <p><a class="btn primary small-btn" href="j3-2-run.html">Next: Maya's run of visits</a></p>
+</main>
+</div>
+</body>
+</html>

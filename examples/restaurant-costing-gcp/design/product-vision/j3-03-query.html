@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 3: a price that looks wrong | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html">Deliveries</a><a href="j3-01-supplier.html" aria-current="page">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 3, page 3 of 5</p>
+  <h1>Check one price before it changes anything</h1>
+
+  <div class="note note-warn">
+    <strong>&#9650; Double cream, 2 litres: this looks wrong</strong>
+    You typed <strong>£0.60</strong>. Last time it was <strong>£6.00</strong> (£3.00 a litre). £0.60 would be £0.30 a litre, a tenth of the usual. Nothing has changed because of it. No dish has moved.
+  </div>
+  <div class="card">
+    <p class="lead">Did you mean £6.00?</p>
+    <div class="btn-row">
+      <a class="btn btn-primary btn-big" href="j3-04-this-week.html">Yes, £6.00 (the same as before)</a>
+      <a class="btn btn-quiet" href="j3-02-prices.html">Type it again</a>
+      <span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">No, it really is £0.60</button><span class="hint">Not clickable in this mock-up: this would save £0.60 and re-cost every dish with cream in it.</span></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>What is already saved</h2>
+    <ul>
+      <li>Unsalted butter, 10 kg case: £72.00, up from £60.00 (+20%). Saved.</li>
+      <li>Pennine Pantry Thick Mayonnaise 5 L: £14.50. Saved as a new product.</li>
+      <li>Double cream: <strong>held</strong>, waiting for your answer above.</li>
+    </ul>
+    <p class="small">One odd price does not stop the others from being saved. Typing a case price where a kilo price belongs is caught the same way.</p>
+  </div>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> A price very far from last time is queried before it is used. How far counts as "very far" is not decided.</p>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 3: invoice and butter</span><a class="btn btn-tour" href="j3-04-this-week.html">Next step</a></div>
+</body>
+</html>

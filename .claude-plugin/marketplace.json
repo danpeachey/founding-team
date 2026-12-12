@@ -1,0 +1,14 @@
+{
+  "name": "founding-team",
+  "description": "A team of specialist Claude Code agents and a plan-before-you-build workflow, set up for your project from a short interview.",
+  "owner": {
+    "name": "Dan Peachey"
+  },
+  "plugins": [
+    {
+      "name": "founding-team",
+      "source": "./",
+      "description": "Interviews you about what you are building, then proposes and writes a team of specialist Claude Code agents and a plan-before-you-build workflow for your project. Then offers to take you from the idea to clickable mock-ups and a roadmap."
+    }
+  ]
+}

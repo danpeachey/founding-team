@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 2: where it hurts and how it started</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 2 &middot; where it hurts &middot; patient</span>
+  <a href="j2-3-history.html">Next: care so far and health history &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>Forms for your first visit</small></header>
+  <main id="main">
+    <p class="progress-text">Step 2 of 5: where it hurts and how it started</p>
+    <progress value="2" max="5" aria-label="Step 2 of 5"></progress>
+    <p><span class="saved">Saved just now</span></p>
+    <h1>Where does it hurt?</h1>
+
+    <fieldset>
+      <legend>Tick all that apply</legend>
+      <label class="choice"><input type="checkbox"><span>Neck</span></label>
+      <label class="choice"><input type="checkbox"><span>Shoulder</span></label>
+      <label class="choice"><input type="checkbox"><span>Upper back</span></label>
+      <label class="choice chosen"><input type="checkbox" checked><span>Low back</span></label>
+      <label class="choice"><input type="checkbox"><span>Hip</span></label>
+      <label class="choice"><input type="checkbox"><span>Knee</span></label>
+      <label class="choice"><input type="checkbox"><span>Somewhere else</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>How bad is it today? <span class="hint">0 is no pain. 10 is the worst you can imagine.</span></legend>
+      <div class="painrow">
+        <label><input type="radio" name="p">0</label><label><input type="radio" name="p">1</label><label><input type="radio" name="p">2</label>
+        <label><input type="radio" name="p">3</label><label><input type="radio" name="p">4</label><label><input type="radio" name="p">5</label>
+        <label class="chosen"><input type="radio" name="p" checked>6</label><label><input type="radio" name="p">7</label><label><input type="radio" name="p">8</label>
+        <label><input type="radio" name="p">9</label><label><input type="radio" name="p">10</label>
+      </div>
+      <p class="small"><b>You picked 6.</b></p>
+    </fieldset>
+    <div class="two">
+      <div class="field"><label for="best">At its best, in the last week <span class="hint">0 to 10</span></label>
+        <select id="best"><option>0</option><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+      <div class="field"><label for="worst">At its worst, in the last week <span class="hint">0 to 10</span></label>
+        <select id="worst"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></div>
+    </div>
+
+    <div class="field"><label for="when">When did it start?</label>
+      <select id="when"><option>Less than a week ago</option><option selected>1 to 4 weeks ago</option><option>1 to 3 months ago</option><option>More than 3 months ago</option></select></div>
+    <div class="field"><label for="how">How did it start?</label>
+      <select id="how"><option>A fall or accident</option><option selected>After lifting or moving something</option><option>Slowly, with no single cause</option><option>After surgery</option><option>Not sure</option></select></div>
+    <div class="field"><label for="goal">What would you like to be able to do again? <span class="hint">In your own words. You can skip this.</span></label>
+      <textarea id="goal">Pick up my niece without it hurting.</textarea></div>
+
+    <div class="undecided"><strong>Not decided yet</strong> These questions are the designer's guess at a short form. They have not been compared with Priya's own blank intake packet, and the clinic's own questions may differ (open question 8: whose forms and what they hold).</div>
+
+    <a class="btn primary" href="j2-3-history.html">Next</a>
+    <a class="btn secondary" href="j2-1-details.html">Back</a>
+  </main>
+</div>
+</body>
+</html>

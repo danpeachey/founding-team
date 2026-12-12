@@ -1,0 +1,8 @@
+{
+  "name": "founding-team",
+  "version": "0.1.0",
+  "description": "Interviews you about what you are building, then proposes and writes a team of specialist Claude Code agents and a plan-before-you-build workflow for your project. Then offers to take you from the idea to clickable mock-ups and a roadmap.",
+  "author": { "name": "Dan Peachey" },
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "planning", "founders", "workflow"]
+}

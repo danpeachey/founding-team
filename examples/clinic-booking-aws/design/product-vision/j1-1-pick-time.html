@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 1, step 1: pick a first visit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 1 &middot; pick the first visit &middot; patient, on her phone</span>
+  <a href="j1-2-run.html">Next: ask for the run &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>214 Maple Street, Suite 3, Maple Hollow, OH</small></header>
+  <main id="main">
+    <p class="progress-text">Step 1 of 3: pick your first visit</p>
+    <progress value="1" max="3" aria-label="Step 1 of 3"></progress>
+    <h1>When can you come in for your first visit?</h1>
+    <p>Your first visit is called an evaluation. It is the first time you meet your therapist. These are the times the clinic has open for online requests.</p>
+
+    <fieldset>
+      <legend>Tuesday, January 5</legend>
+      <label class="choice chosen"><input type="radio" name="t" checked><span><b>9:00 AM</b>with Luis Ferreira, PT</span></label>
+      <label class="choice"><input type="radio" name="t"><span><b>10:00 AM</b>with Luis Ferreira, PT</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>Wednesday, January 6</legend>
+      <label class="choice"><input type="radio" name="t"><span><b>8:00 AM</b>with Dana Okafor, PT, DPT</span></label>
+      <label class="choice"><input type="radio" name="t"><span><b>1:00 PM</b>with Luis Ferreira, PT</span></label>
+    </fieldset>
+    <p><a href="#main">Show more days</a> (not clickable in this mock-up)</p>
+
+    <a class="btn primary" href="j1-2-run.html">Next</a>
+    <p class="small muted">Prefer to talk to a person? Call 330-555-0142.</p>
+
+    <div class="undecided"><strong>Not decided yet</strong> Which times patients see here, and which visits a patient can book online at all (open question 6). In this picture the clinic chose them in advance, so the product never needs to see the clinic's real schedule. See <a href="j5-1-open-times.html">where the owner sets them</a>.</div>
+  </main>
+</div>
+</body>
+</html>

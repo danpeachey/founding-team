@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4: the to enter list</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; the to enter list &middot; front desk</span>
+  <a href="j4-3b-confirmed.html">Next: press Confirm to Maya &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html" aria-current="page">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>To enter in your records system: Maya Lindqvist</h1>
+    <p>Accepted Mon Dec 14, 8:02 AM</p>
+  </div>
+
+  <p class="big-count">11 things to enter now: 8 patient fields, 1 eval and 2 repeating series.
+    <span id="enter-count" aria-live="polite" class="small">Tick each one as you enter it.</span></p>
+  <p>This is what is typed twice for one new patient with a twice-a-week run: she typed her details here, and you copy them across. Clinic Booking cannot see your records system, so <b>nobody checks that you really entered these</b>. The ticks are yours. Later, when her form is done, 2 more fields and the form itself are added (section 4).</p>
+
+  <div class="estimate"><strong>An estimate.</strong> Every number on this page is the team's estimate and has not been checked with a clinic. The list is counted from the rows below, and your records system may ask for more (address, sex) or fewer.</div>
+
+  <h2>1. The patient: 8 fields, in the order a records system asks for them</h2>
+  <p class="small muted">Here they are in one block, with a copy button for each line and one for the whole block. "Copy-ready" is only a name: you still enter every one of the 8 fields yourself. <b>The copy buttons do not work in this mock-up.</b></p>
+  <p class="small"><b>4 of the 8 are insurance details</b> (company, member ID, group number, subscriber). Whether the intake form collects insurance at all is not decided (open question 8: what the intake forms hold), so the count depends on that: without insurance this block is 4 fields.</p>
+  <div role="group" aria-label="Patient fields to copy">
+    <div class="copyrow"><input type="checkbox" data-enter id="f1" aria-labelledby="n1"><span class="nm" id="n1">Name (last, first)</span><code>Lindqvist, Maya</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f2" aria-labelledby="n2"><span class="nm" id="n2">Date of birth</span><code>06/09/1988</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f3" aria-labelledby="n3"><span class="nm" id="n3">Mobile phone</span><code>330-555-0171</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f4" aria-labelledby="n4"><span class="nm" id="n4">Email</span><code>maya.lindqvist@example.com</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f5" aria-labelledby="n5"><span class="nm" id="n5">Insurance company</span><code>Lakeshore Mutual Health</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f6" aria-labelledby="n6"><span class="nm" id="n6">Member ID</span><code>LMH0004821</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f7" aria-labelledby="n7"><span class="nm" id="n7">Group number</span><code>0000417</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="f8" aria-labelledby="n8"><span class="nm" id="n8">Subscriber</span><code>Maya Lindqvist (self)</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+  </div>
+  <p><span class="btn secondary small-btn">Copy the whole block <span class="nc">(not clickable in this mock-up)</span></span></p>
+
+  <h2>2. The eval, entered as a single visit</h2>
+  <p>The eval has its own length and its own visit type, so it is entered on its own, before the run: 5 values.</p>
+  <div role="group" aria-label="The eval to enter">
+    <div class="copyrow"><input type="checkbox" data-enter id="e1" aria-labelledby="ne1"><span class="nm" id="ne1">Eval</span><code>Tue Jan 5, 9:00 AM, 60 minutes, visit type: evaluation, Luis Ferreira, PT</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+  </div>
+
+  <h2>3. The run of visits: 2 repeating series</h2>
+  <p><b>Set up 2 repeating series, one per weekday, each line with weekday, time, visit length, visit type and therapist.</b></p>
+  <p>Your records system can repeat an appointment weekly, but twice a week means setting up two repeating series, one for each day. That is how Priya's old records system worked; another clinic's system may differ. So the run is entered once in each system, and in your records system it is two entries.</p>
+  <div role="group" aria-label="Repeating series to set up">
+    <div class="copyrow"><input type="checkbox" data-enter id="s1" aria-labelledby="ns1"><span class="nm" id="ns1">Series 1 of 2</span><code>Tuesdays, 9:00 AM, 45 minutes, visit type: follow-up, Luis Ferreira, PT. Jan 12 to Feb 9, 5 visits.</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+    <div class="copyrow"><input type="checkbox" data-enter id="s2" aria-labelledby="ns2"><span class="nm" id="ns2">Series 2 of 2</span><code>Thursdays, 9:00 AM, 45 minutes, visit type: follow-up, Luis Ferreira, PT. Jan 7 to Feb 11, 6 visits.</code><span class="btn secondary small-btn">Copy <span class="nc">(not clickable in this mock-up)</span></span></div>
+  </div>
+  <p class="small">The eval (Jan 5) plus 5 Tuesdays plus 6 Thursdays is 12 visits. The visit lengths, 60 minutes for an eval and 45 for a follow-up, are examples the owner sets.</p>
+  <div class="box warn">
+    <span class="label">These are a request until the eval</span>
+    <p>The therapist confirms the plan of care at the eval on Jan 5. If it changes, both systems have to change. <a href="j4-u-plan-changed.html">See what that costs.</a></p>
+  </div>
+  <div class="box info">
+    <span class="label">Why the records system stays the schedule</span>
+    <p>The visit has to be on the schedule before the therapist can open a note for it. So every visit has to be in the records system anyway. Clinic Booking holds a copy of the run so it can send the reminders.</p>
+  </div>
+
+  <h2>4. Later, when her form is done</h2>
+  <div class="copyrow"><input type="checkbox" disabled id="p0" aria-labelledby="np0"><span class="nm" id="np0">Emergency contact</span><span><span class="chip wait">Waiting</span> She gives it on her intake form: name and phone, 2 more fields to enter.</span><span></span></div>
+  <div class="copyrow"><input type="checkbox" disabled id="p1" aria-labelledby="np1"><span class="nm" id="np1">Intake form (file)</span><span><span class="chip wait">Waiting</span> She has not finished her form yet. When she does, the finished form is moved into her chart as a file. 1 more thing to do.</span><span></span></div>
+  <div class="undecided"><strong>Not decided yet</strong> Who moves the completed form into the chart, the front desk or the therapist. The front desk otherwise sees only whether the form is done, not what is in it. A professional on health privacy law must say whether the desk may see the answers in order to file the form.</div>
+  <p class="small">So for Maya, 10 patient fields in all: 6 about her (name, date of birth, phone, email, emergency contact name and phone) and 4 insurance.</p>
+
+  <h2>Then: confirm to Maya</h2>
+  <p>When all 11 are ticked, press "Confirm to Maya". She gets one text. Not before: she should not get a text for visits that are not in the records system. A text cannot be taken back, so check the ticks first.</p>
+  <a class="btn primary" href="j4-3b-confirmed.html">Confirm to Maya</a>
+
+  <h2>Everything that is typed twice</h2>
+  <div class="estimate"><strong>Estimates.</strong> Every row below is an estimate and has not been checked with a clinic. A "second entry" means one thing typed, ticked, marked or looked up in the second system. "Here" means Clinic Booking.</div>
+  <table>
+    <caption>The honest list: what is done twice, case by case</caption>
+    <thead><tr><th scope="col">Case</th><th scope="col">What is done a second time</th><th scope="col">How many (estimate, not checked with a clinic)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A new patient asks online</th><td>Her details, entered in the records system from the block above. 4 of the fields are insurance details, so the count depends on what the intake form collects (not decided).</td><td><b>10 fields</b> (8 now, 2 emergency contact later). 6 without insurance.</td></tr>
+      <tr><th scope="row">Checking the requested times are free</th><td>Looking in the records system before accepting, because Clinic Booking cannot see it. A taken time means offering other times and starting again.</td><td><b>3 looks</b> (the eval, the Tuesday series, the Thursday series)</td></tr>
+      <tr><th scope="row">The eval</th><td>Entered as a single visit with its own length and type.</td><td><b>1 entry</b> of 5 values</td></tr>
+      <tr><th scope="row">Her run of visits</th><td>Entered as repeating series, each line with weekday, time, visit length, visit type and therapist. "2 repeating series, one per weekday" is how Priya's old records system worked; another clinic's may differ.</td><td><b>2 entries</b> of 5 values each</td></tr>
+      <tr><th scope="row">The same patient's intake form</th><td>The finished form, moved into the chart as a file. Who does it is not decided.</td><td><b>1 file</b></td></tr>
+      <tr><th scope="row">Marking every visit: came, no-show or late cancel (the part Priya says a front desk would drop first)</th><td>Marked here after each visit, on top of the same mark in the records system. <b>This is the biggest daily load.</b></td><td><b>Up to 12 marks</b> for Maya's run, one per visit. 7 on the day shown on <a href="j3-1-today.html">Today</a>.</td></tr>
+      <tr><th scope="row">A booking taken by phone</th><td>Entered in the records system, then <a href="j4-4-phone-booking.html">here</a> too, or she gets no reminders.</td><td><b>8 entries</b> for a new patient (7 fields and the texts tick), 4 for a patient already here</td></tr>
+      <tr><th scope="row">A moved or missed visit</th><td>Changed in the records system, then <a href="j4-u-move-visit.html">here</a> too.</td><td><b>2 changes</b> per visit, 1 in each system</td></tr>
+      <tr><th scope="row">The therapist changes the plan at the eval</th><td>Example: 3 times a week for 4 weeks instead. The 2 old series are ended and 3 new ones set up, in both systems. <a href="j4-u-plan-changed.html">See it.</a></td><td><b>5 series changes</b> here, and the same 5 in the records system</td></tr>
+      <tr><th scope="row">A therapist is out for a day</th><td>Every visit that day is changed in both systems. Example: Dana's day on <a href="j3-1-today.html">Today</a>.</td><td><b>4 changes</b> here, and 4 in the records system</td></tr>
+      <tr><th scope="row">A patient finishes early or stops coming mid-run</th><td>The remaining visits are removed in both systems, or the reminders keep going for visits that will not happen. Example: she stops after visit 8 of 12.</td><td><b>4 visits removed</b> here, and 4 in the records system. Up to 11 if she stops after the eval.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>A made-up typical day</h2>
+  <p class="small muted">Made up to show the size of it, not measured: 7 visits, 1 new patient asking online, 1 phone booking of a new patient, 2 moved or missed visits.</p>
+  <table>
+    <caption>Second entries here in one made-up day (estimate, not checked with a clinic)</caption>
+    <thead><tr><th scope="col">What</th><th scope="col">Second entries</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Marking 7 visits</th><td>7</td></tr>
+      <tr><th scope="row">1 new patient online: 10 fields, 1 eval, 2 series</th><td>13 (and 3 looks and 1 file)</td></tr>
+      <tr><th scope="row">1 phone booking of a new patient</th><td>8</td></tr>
+      <tr><th scope="row">2 moved or missed visits</th><td>2</td></tr>
+      <tr><th scope="row">Total on an ordinary day</th><td><b>about 30</b>, plus 3 looks and 1 file</td></tr>
+    </tbody>
+  </table>
+  <p>A day with a therapist out adds about 4, and a plan changed at an eval adds 5. The records system's own entries are not counted here, because the clinic makes them anyway. No saving of time is claimed on this page.</p>
+  <div class="review"><strong>Priya's verdict (2026-12-12)</strong> "30 second entries a day is more than my old front desk would have put up with for long. Marking came / no-show / late cancel twice is the part they'd drop first."<br>To test with real clinics before the front desk side is built.</div>
+
+  <div class="undecided"><strong>Not decided yet</strong> Whether Clinic Booking replaces the scheduling in a clinic's records system, sits beside it (as drawn here), or connects to it (open question 4). No connection to a records system is drawn anywhere in this board.</div>
+  <p><a class="btn secondary small-btn" href="j4-4-phone-booking.html">Next: a booking taken by phone</a></p>
+</main>
+</div>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('input[data-enter]');
+  var out=document.getElementById('enter-count');
+  if(!out||!boxes.length)return;
+  function update(){
+    var n=0;
+    for(var i=0;i<boxes.length;i++){if(boxes[i].checked)n++;}
+    out.textContent=n+' of '+boxes.length+' entered';
+  }
+  for(var i=0;i<boxes.length;i++){boxes[i].addEventListener('change',update);}
+  update();
+})();
+</script>
+</body>
+</html>

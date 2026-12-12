@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 2: the mayonnaise is marked | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Callum Reyes</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html" aria-current="page">Deliveries</a><a href="j3-01-supplier.html">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 2, page 2 of 7</p>
+  <h1>Mayonnaise marked as different today</h1>
+  <div class="note note-unc">
+    <strong><span aria-hidden="true">?</span> Unconfirmed until the label is checked</strong>
+    Callum has done his part. Dani will be asked to check the label on the tub. Until she does, the dishes below show as UNCONFIRMED and their allergens are not treated as known.
+    <span style="display:block;margin-top:.4rem;font-weight:700">Until the label is read, front of house comes to the pass and asks the chef about these dishes.</span>
+  </div>
+
+  <div class="card">
+    <h2>What the delivery says</h2>
+    <p>We normally get: Hartwell's Real Mayonnaise 5 L (code WF-20418)<br>
+       Delivered: <strong>Pennine Pantry Thick Mayonnaise 5 L (code WF-20977)</strong></p>
+    <p class="small">"We normally get" is the usual product: the one the kitchen last entered a label for. It is not a record of what was ordered.</p>
+    <p class="small">The name and code come from the delivery note. If Callum had no note to hand, he would be asked "What does the tub say?" and could leave it blank for Dani.</p>
+  </div>
+
+  <h2>What is now unconfirmed</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Item</th><th scope="col">Kind</th><th scope="col">State</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tartare sauce</th><td>Sub-recipe (made in the kitchen, uses mayonnaise)</td><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td></tr>
+      <tr><th scope="row">Marie Rose sauce</th><td>Sub-recipe (made in the kitchen, uses mayonnaise)</td><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td></tr>
+      <tr><th scope="row">Beer-battered haddock, chips, tartare sauce</th><td>Dish (through the tartare sauce)</td><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td></tr>
+      <tr><th scope="row">Prawn cocktail, Marie Rose sauce, brown bread</th><td>Dish (through the Marie Rose sauce)</td><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> Sub-recipes (the tartare sauce and the Marie Rose sauce are each a recipe inside a recipe) and the way the unconfirmed state passes up from one to the other.</p>
+
+  <p class="small">Costs are not affected: GP carries on from the last price until the invoice is typed in.</p>
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j2-03-label.html">Later: Dani checks the label</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 2: different brand</span><a class="btn btn-tour" href="j2-03-label.html">Next step</a></div>
+</body>
+</html>

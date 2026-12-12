@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4, unhappy path: the therapist changes the plan at the eval</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; unhappy path &middot; the plan changes at the eval &middot; front desk</span>
+  <a href="j5-1-open-times.html">Next: journey 5, the owner &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>The therapist changes the plan at the eval: Maya Lindqvist</h1>
+    <p>Tuesday, January 5, 10:20 AM &middot; a different case from the moved visit, on the day of the eval</p>
+  </div>
+
+  <div class="box warn">
+    <span class="label">What happened</span>
+    <p>Maya asked for twice a week for 6 weeks, because her doctor's referral said so. At the eval, Luis set her plan of care differently: <b>3 times a week for 4 weeks</b>, Mondays, Wednesdays and Fridays at 1:00 PM, from Mon Jan 11 to Fri Feb 5. That is 12 visits after the eval, 13 in all. This is normal: the therapist sets how often and for how long at the eval.</p>
+  </div>
+  <p>How Luis tells the desk is not drawn here. Until the desk changes both systems, her old run is still in both, and her reminders keep going for visits that will not happen.</p>
+
+  <h2>The run changes in both places</h2>
+  <ol class="plain-steps">
+    <li>
+      <b>In your records system:</b> end the 2 old repeating series and set up 3 new ones, each line with weekday, time, visit length, visit type and therapist.
+      <label class="choice chosen"><input type="checkbox" checked><span>Done in the records system (5 changes)</span></label>
+    </li>
+    <li>
+      <b>Here, in Clinic Booking:</b> make the same 5 changes. They are shown as done.
+      <label class="choice chosen"><input type="checkbox" checked><span>Done here (5 changes)</span></label>
+    </li>
+  </ol>
+
+  <table>
+    <caption>The 5 changes, in each system</caption>
+    <thead><tr><th scope="col">Change</th><th scope="col">Weekday, time, length, type, therapist</th><th scope="col">Visits</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span class="chip no">Ended</span> Old series 1</th><td>Tuesdays, 9:00 AM, 45 minutes, follow-up, Luis Ferreira, PT</td><td>5 visits removed (Jan 12 to Feb 9)</td></tr>
+      <tr><th scope="row"><span class="chip no">Ended</span> Old series 2</th><td>Thursdays, 9:00 AM, 45 minutes, follow-up, Luis Ferreira, PT</td><td>6 visits removed (Jan 7 to Feb 11)</td></tr>
+      <tr><th scope="row"><span class="chip done">New</span> Series 1</th><td>Mondays, 1:00 PM, 45 minutes, follow-up, Luis Ferreira, PT</td><td>4 visits (Jan 11 to Feb 1)</td></tr>
+      <tr><th scope="row"><span class="chip done">New</span> Series 2</th><td>Wednesdays, 1:00 PM, 45 minutes, follow-up, Luis Ferreira, PT</td><td>4 visits (Jan 13 to Feb 3)</td></tr>
+      <tr><th scope="row"><span class="chip done">New</span> Series 3</th><td>Fridays, 1:00 PM, 45 minutes, follow-up, Luis Ferreira, PT</td><td>4 visits (Jan 15 to Feb 5)</td></tr>
+    </tbody>
+  </table>
+  <p class="small">The 3 new lines carry 15 values to type in each system. This is on top of the 2 series and the eval entered when the request was accepted. It is added to the count of what is typed twice: <a href="j4-3-to-enter.html">see the full list</a>. This is an estimate and has not been checked with a clinic.</p>
+
+  <div class="box bad">
+    <span class="label">If you forget the second system</span>
+    <p>Clinic Booking cannot see the records system, so it keeps the old run. Maya would still get this on Wed Jan 6 in the afternoon, for a Thursday visit that no longer exists:</p>
+    <div class="sms"><p class="msg">Maple Street PT: visit Thu Jan 7, 9:00 AM. Reply C to confirm or N if you can't make it. Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">136 characters</p>
+    <p>And every reminder after it, until the old series is ended here. A patient who finishes early or stops coming has the same problem: the remaining visits must be removed in both systems, or the reminders keep going.</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> Whether patients ask for the whole run online, with the desk changing it after the eval (as drawn), or only for the eval, with the desk booking the rest afterward (open question 5: booking a run of visits; open question 4: whether the records system stays the schedule).</div>
+  <div class="undecided"><strong>Not decided yet</strong> At 3 visits a week Maya gets 3 reminders a week. The consent she gave says "usually 2 texts a week". Whether that wording is still right is a question for a lawyer (open question 25: questions for a lawyer on texting).</div>
+
+  <p><a class="btn primary" href="j5-1-open-times.html">Next: journey 5, the owner</a></p>
+  <p><a class="btn secondary" href="j3-2-run.html">See Maya's run of visits</a></p>
+</main>
+</div>
+</body>
+</html>

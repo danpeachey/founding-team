@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 1: adding ingredients | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen</div></div>
+  <nav class="nav" aria-label="Main">
+    <span class="tab-off" aria-current="page" aria-disabled="true">Dishes</span><span class="tab-off" aria-disabled="true">Deliveries</span><span class="tab-off" aria-disabled="true">Prices</span><span class="tab-off" aria-disabled="true">This week</span><span class="tab-off" aria-disabled="true">Allergen matrix</span>
+  </nav>
+  <p class="tabs-note">Tabs are switched off in this journey: on day one there is nothing in them yet.</p>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 1, page 3 of 7</p>
+  <div class="scene">Dani types the hake dish in between jobs, with the paper invoices beside her. The cost grows as each line goes in. She does not have to finish.</div>
+  <h1>New dish: Pan-roast hake, brown butter and capers, new potatoes</h1>
+
+  <div class="note">
+    <strong>Each ingredient needs its price typed once, from an invoice or a receipt. After that PrepLedger remembers it.</strong>
+    On day one that is seven prices for this dish. Nothing is blocked if you leave one out: the cost simply says it is not complete.
+    <span class="guess">Guess: not yet agreed with Tom</span> How long the first dish really takes is the thing to test with a chef.
+  </div>
+
+  <div class="card">
+    <h2>Pricing the first ingredient</h2>
+    <p>Dani picks <strong>Whole hake, gutted</strong>, then types what the invoice says.</p>
+    <div class="grid2">
+      <div>
+        <label for="pk">Pack</label>
+        <div class="pick" role="group" aria-label="Pack">
+          <span class="inert-opt on" aria-current="true">per kg</span><span class="inert-opt">per box</span><span class="inert-opt">each</span>
+        </div>
+        <span class="hint">Not clickable in this mock-up</span>
+        <label for="pr">Price, as on the invoice line</label>
+        <input id="pr" class="num-in" type="text" inputmode="decimal" value="£9.00">
+      </div>
+      <div>
+        <p><strong>Whole hake, gutted: £9.00 per kg, from the Penmoor Fish invoice.</strong></p>
+        <p class="small">This is the figure PrepLedger will remember for next time. The 680 g of fillet the dish needs is worked out from the yield (50%): 1.36 kg whole, which is £12.24.</p>
+        <p class="small">Where a price came from is kept with it, and shown in the list below.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>The dish</h2>
+      <label for="mk">Makes (portions)</label>
+      <input id="mk" class="num-in" type="text" inputmode="numeric" value="4">
+      <label for="mp">Menu price, with VAT</label>
+      <input id="mp" class="num-in" type="text" inputmode="decimal" value="£18.00">
+      <p class="small">Without VAT: <strong>£15.00</strong>. GP is worked out on this figure. <span class="guess">Guess: not yet agreed with Tom</span> 20% VAT, used only for this made-up menu.</p>
+      <label for="tg">Target GP%</label>
+      <input id="tg" class="num-in" type="text" value="70%">
+      <p class="small">70% unless you change it for this dish. <span class="guess">Guess: not yet agreed with Tom</span></p>
+    </div>
+
+    <div class="card" aria-live="polite">
+      <h2>So far</h2>
+      <div class="stats">
+        <div class="stat"><div class="label">Cost per portion so far</div><div class="num">£3.68</div></div>
+        <div class="stat"><div class="label">GP so far</div><div class="num">75.5%</div></div>
+      </div>
+      <p><span class="flag flag-part"><span aria-hidden="true">&#9680;</span> Not fully costed</span> One ingredient has no price yet (parsley), so this is not the full cost.</p>
+    </div>
+  </div>
+
+  <h2>Ingredients</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <caption class="small" style="text-align:left;padding:.4rem .6rem">Typed quantities are what the dish needs, ready to cook. Yield is entered once for the ingredient.</caption>
+    <thead><tr><th scope="col">Ingredient</th><th scope="col">Quantity</th><th scope="col">Where the price came from</th><th scope="col" class="n">Cost for 4 portions</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Whole hake, gutted<br><span class="small">Yield 50%: 680 g fillet needs 1.36 kg whole at &pound;9.00/kg</span></th><td>680 g fillet</td><td class="small">typed today from the Penmoor Fish invoice</td><td class="n num-sm">£12.24</td></tr>
+      <tr><th scope="row">Unsalted butter</th><td>160 g</td><td class="small">typed today from the Westmoor invoice</td><td class="n num-sm">£0.96</td></tr>
+      <tr><th scope="row">New potatoes</th><td>600 g</td><td class="small">typed today from the Greenway Veg invoice</td><td class="n num-sm">£0.75</td></tr>
+      <tr><th scope="row">Capers</th><td>40 g</td><td class="small">typed today from the Westmoor invoice</td><td class="n num-sm">£0.38</td></tr>
+      <tr><th scope="row">Lemons</th><td>1</td><td class="small">typed today from the Greenway Veg invoice</td><td class="n num-sm">£0.30</td></tr>
+      <tr><th scope="row">Rapeseed oil</th><td>40 ml</td><td class="small">typed today from the Westmoor invoice</td><td class="n num-sm">£0.09</td></tr>
+      <tr class="hl"><th scope="row">Flat-leaf parsley</th><td>20 g</td><td class="small">no price typed yet</td><td class="n"><span class="flag flag-warn flag-part"><span aria-hidden="true">&#9680;</span> No price yet</span></td></tr>
+    </tbody>
+    <tfoot><tr><th scope="row" colspan="3">Cost so far for 4 (6 of 7 ingredients priced)</th><td class="n num-sm">£14.72</td></tr></tfoot>
+  </table>
+  </div>
+  <div class="btn-row"><span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">+ Add another ingredient</button><span class="hint">Not clickable in this mock-up</span></span></div>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> Yield is typed as a percentage (50%), and the whole weight is worked out for you. Ingredients are picked from a list, with the last quantity remembered.</p>
+
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j1-04-part-gp.html">Save the dish</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 1: first dish</span><a class="btn btn-tour" href="j1-04-part-gp.html">Next step</a></div>
+</body>
+</html>

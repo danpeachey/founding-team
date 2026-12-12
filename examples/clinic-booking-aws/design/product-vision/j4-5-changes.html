@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4: changes to make here</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; changes to make here &middot; front desk</span>
+  <a href="j4-u-move-done.html">Next: finish Maya's change &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html" aria-current="page">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Changes to make here (2)</h1>
+    <p>Wednesday, January 6, 9:20 AM &middot; before Maya's change is finished</p>
+  </div>
+  <p>Things you did in your records system and have not yet recorded in Clinic Booking. <b>You</b> tell Clinic Booking; it cannot see your records system. Each one stays on this list until you finish it, because until then Clinic Booking still holds the old visit.</p>
+
+  <table>
+    <caption>Waiting for you, oldest first</caption>
+    <thead><tr><th scope="col">Patient</th><th scope="col">What you did in your records system</th><th scope="col">What goes wrong if it is left</th><th scope="col"><span class="visually-hidden">Action</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tom Brandt<br><span class="chip stop">No-show</span></th><td>Visit 6, Tue Jan 5, 8:00 AM: you marked it a no-show there (did not come and did not cancel). He had replied C the day before, so <a href="j3-1-today.html">Today</a> showed him as confirmed at 7:30 AM.</td><td>The visit is not counted as a no-show here, and the count on the owner's page is too low.</td><td><span class="btn secondary small-btn">Mark it here <span class="nc">(not clickable in this mock-up)</span></span></td></tr>
+      <tr class="flag"><th scope="row">Maya Lindqvist<br><span class="chip moved">Moved</span></th><td>Visit 4: you moved it from Thu Jan 14, 9:00 AM to Fri Jan 15, 9:00 AM (Wed Jan 6, 9:14 AM).</td><td><b>A reminder for the old time goes out Wed Jan 13, afternoon.</b></td><td><a class="btn primary small-btn" href="j4-u-move-done.html">Change it here too</a></td></tr>
+    </tbody>
+  </table>
+  <p class="small">A no-show and a late cancel are different things and are marked separately.</p>
+
+  <div class="box warn">
+    <span class="label">What this list cannot do</span>
+    <p>It only knows what you tell it. It cannot look into your records system. If someone moves a visit there and nobody records it here, nothing on any screen will notice.</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> Whether the records system stays the schedule (open question 4: replace, sit beside or connect), and where the line between a no-show and a late cancel is drawn (open question 7: no-shows and late cancels).</div>
+  <p><a class="btn secondary small-btn" href="j4-u-move-done.html">Next: finish Maya's change</a></p>
+</main>
+</div>
+</body>
+</html>

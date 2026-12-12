@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 2: care so far and health history</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 2 &middot; care so far and health history &middot; patient</span>
+  <a href="j2-u-not-saved.html">If it cannot save &rarr;</a>
+  <a href="j2-u-come-back.html">If she stops here &rarr;</a>
+  <a href="j2-3b-screening.html">Next: a few safety questions &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>Forms for your first visit</small></header>
+  <main id="main">
+    <p class="progress-text">Step 3 of 5: care so far and health history</p>
+    <progress value="3" max="5" aria-label="Step 3 of 5"></progress>
+    <p><span class="saved">Saved just now</span> <span class="small muted">Mon Jan 4, 6:42 PM</span></p>
+    <h1>Your care so far, and your health</h1>
+    <p>"Not sure" is a fine answer. Your therapist will go over it with you.</p>
+
+    <div class="field"><label for="doc">Who sent you here? <span class="hint">Your doctor's name, or "no one". You can skip this.</span></label>
+      <input id="doc" type="text" value="Dr. Anneli Voss"></div>
+
+    <fieldset>
+      <legend>Have you had physical therapy, or a scan or X-ray, for this problem before?</legend>
+      <label class="choice"><input type="radio" name="e1"><span>Yes</span></label>
+      <label class="choice chosen"><input type="radio" name="e1" checked><span>No</span></label>
+      <label class="choice"><input type="radio" name="e1"><span>Not sure</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Did this happen at work, or in a car accident?</legend>
+      <label class="choice chosen"><input type="radio" name="e2" checked><span>No, neither</span></label>
+      <label class="choice"><input type="radio" name="e2"><span>At work</span></label>
+      <label class="choice"><input type="radio" name="e2"><span>In a car accident</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Do you have any of these? <span class="hint">Tick all that apply.</span></legend>
+      <label class="choice"><input type="checkbox"><span>High blood pressure</span></label>
+      <label class="choice"><input type="checkbox"><span>Heart condition</span></label>
+      <label class="choice"><input type="checkbox"><span>Diabetes</span></label>
+      <label class="choice"><input type="checkbox"><span>Osteoporosis</span></label>
+      <label class="choice"><input type="checkbox"><span>Cancer, now or in the past</span></label>
+      <label class="choice"><input type="checkbox"><span>Asthma or lung condition</span></label>
+      <label class="choice chosen"><input type="checkbox" checked><span>None of these</span></label>
+    </fieldset>
+
+    <div class="field"><label for="meds">Medicines you take <span class="hint">Or write "none". You can skip this and tell your therapist.</span></label>
+      <textarea id="meds">Ibuprofen when needed.</textarea></div>
+    <div class="field"><label for="all">Allergies <span class="hint">Or write "none".</span></label>
+      <textarea id="all">None.</textarea></div>
+
+    <div class="undecided"><strong>Not decided yet</strong> These questions are the designer's guess until Priya's own blank packet is seen. A real PT packet has more; this keeps each step short.</div>
+
+    <a class="btn primary" href="j2-3b-screening.html">Next</a>
+    <a class="btn secondary" href="j2-2-today.html">Back</a>
+    <p class="small muted">Stopping here? Just close this page. The same link brings you back.</p>
+  </main>
+</div>
+</body>
+</html>

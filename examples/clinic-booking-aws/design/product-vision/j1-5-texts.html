@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 1: every text Maya gets</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 1 &middot; every text &middot; patient</span>
+  <a href="j2-0-link-gate.html">Next: journey 2, the forms &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>The texts, in order</small></header>
+  <main id="main">
+    <h1>Every text Maya can get</h1>
+    <p>The clinic sends one text when it confirms the visits and one the afternoon before each visit. That is usually 2 texts a week while she has visits (twice-a-week run), plus a short answer when she replies. Each text is 160 characters or fewer. The character counts are counted by hand.</p>
+
+    <h2>1. When the clinic confirms the visits</h2>
+    <p class="small muted">Sent once, after the front desk has checked the records system, entered the visits and pressed "Confirm to Maya". Mon Dec 14.</p>
+    <div class="sms"><p class="msg">Maple Street PT: your visits are booked from Tue Jan 5, 9:00 AM. Forms: maplestpt.example/f/Xk7p2Qm9vB4nR8wZ Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">156 characters. The link ends in a long made-up code. A confirmation sent within a day of a visit replaces that visit's reminder, so she does not get two texts for it.</p>
+
+    <h2>2. The afternoon before each visit</h2>
+    <p class="small muted">Sent Mon Jan 4 for the first visit, and again before each of the other 11.</p>
+    <div class="sms"><p class="msg">Maple Street PT: visit Tue Jan 5, 9:00 AM. Reply C to confirm or N if you can't make it. Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">136 characters</p>
+
+    <h2>3. If she replies C</h2>
+    <div class="sms out"><p class="msg">C</p></div>
+    <div class="sms"><p class="msg">Maple Street PT: thanks, you're confirmed for Tue Jan 5, 9:00 AM. Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">113 characters. One short answer, nothing new in it. It carries the clinic's number like every other text.</p>
+
+    <h2>4. If she replies N</h2>
+    <div class="sms out"><p class="msg">N</p></div>
+    <div class="sms"><p class="msg">Maple Street PT: got it. Please call 330-555-0142 to move your visit. Reply STOP to opt out.</p></div>
+    <p class="chars">92 characters. The front desk sees her reply on the Today screen. The visit is <b>not</b> changed by her reply.</p>
+
+    <h2>5. If she replies STOP</h2>
+    <div class="sms out"><p class="msg">STOP</p></div>
+    <div class="sms"><p class="msg">Maple Street PT: you're unsubscribed and will get no more texts. Questions: 330-555-0142.</p></div>
+    <p class="chars">89 characters. Texts stop at once. This is the last text she gets. QUIT, END, REVOKE, OPT OUT, CANCEL and UNSUBSCRIBE do the same.</p>
+
+    <h2>6. If she replies HELP</h2>
+    <div class="sms out"><p class="msg">HELP</p></div>
+    <div class="sms"><p class="msg">Maple Street PT: visit texts. Help: call 330-555-0142. Msg &amp; data rates may apply. Reply STOP to opt out.</p></div>
+    <p class="chars">105 characters.</p>
+
+    <h2>7. Only if the clinic cannot give her the times</h2>
+    <p class="small muted">Sent when the front desk offers other times. <a href="j4-2b-offered.html">See what the front desk does first.</a></p>
+    <div class="sms"><p class="msg">Maple Street PT: other times are open for your visits. Pick one: maplestpt.example/t/Xk7p2Qm9vB4nR8wZ Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">149 characters.</p>
+
+    <div class="box info">
+      <span class="label">What is never in a text</span>
+      <p>The reason for the visit, a diagnosis, what kind of therapist, the word "evaluation", or anything about insurance or money. Only the clinic's name and phone number, the time, a link or a way to reply, and how to stop.</p>
+    </div>
+    <p>The word "cancel" is never a reply option. We use N. If a patient types CANCEL anyway, Clinic Booking treats CANCEL as a request to stop texts. <a href="j3-u-stopped.html">See what the front desk sees.</a></p>
+
+    <div class="undecided"><strong>Not decided yet</strong> The reminder pattern: how many texts and when (open question 9: reminders), and the reply letters C and N. The wording follows the team's research on texting; Priya has not yet decided the pattern. This picture shows one reminder a visit, sent in the afternoon. Whether the first visit gets a second reminder is Priya's call. A lawyer must still confirm whether replies and our answers count toward the number of texts a week.</div>
+
+    <a class="btn primary" href="j2-0-link-gate.html">Continue to journey 2: the forms</a>
+    <a class="btn secondary" href="index.html">Back to the tour</a>
+  </main>
+</div>
+</body>
+</html>

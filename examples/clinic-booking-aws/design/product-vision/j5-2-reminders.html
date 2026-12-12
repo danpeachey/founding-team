@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 5: reminder wording</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 5 &middot; reminder wording &middot; owner</span>
+  <a href="j5-3-counts.html">Next: no-shows and late cancels &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Dana Okafor, PT, DPT, owner</p>
+  <p class="sidenote">This menu is the owner's only. Which roles see which menus is not decided yet.</p>
+  <h2>Owner</h2>
+  <ul>
+    <li><a href="j5-1-open-times.html">Open times</a></li>
+    <li><a href="j5-2-reminders.html" aria-current="page">Reminder wording</a></li>
+    <li><a href="j5-3-counts.html">No-shows and late cancels</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Reminder wording and clinic rules</h1>
+    <p>Set up &middot; Wednesday, December 9, 2026</p>
+  </div>
+  <p>Most of the text is fixed. That is on purpose: every text stays short and has the same parts, and what is left out of it is listed on the right. You change only the parts on the left.</p>
+
+  <div class="two">
+    <div>
+      <h2>What you can change</h2>
+      <div class="field"><label for="nm">Clinic name in texts <span class="hint">Pick from the names registered for texting. Up to 20 characters. Patients see this first. Not free text.</span></label>
+        <select id="nm"><option selected>Maple Street PT</option><option>Maple Street Physical Therapy</option><option>Maple Street Clinic</option></select></div>
+      <p class="small">A clinic may choose a name for texts that does not say "PT", so the name on a lock screen does not show what kind of care it is. The name must match the name registered for texting.</p>
+      <div class="field"><label for="ph">Clinic phone in texts <span class="hint">Accepts a phone number only. Anything else is refused.</span></label><input id="ph" type="tel" inputmode="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" value="330-555-0142"></div>
+      <div class="field"><label for="hr">When the reminder is sent <span class="hint">The afternoon before each visit</span></label>
+        <select id="hr"><option>1:00 PM</option><option selected>3:00 PM</option><option>5:00 PM</option></select></div>
+      <div class="undecided"><strong>Not decided yet</strong> The reminder pattern: how many reminders, when they go, and the reply letters C and N. The wording follows the team's research on texting. Priya has not yet decided it (open question 9: reminders).</div>
+      <div class="undecided"><strong>Not decided yet</strong> Who registers for texting: Clinic Booking for every clinic, or each clinic under its own name (open question 10). It decides whether the clinic can pick its own name here.</div>
+
+      <h2>Visit lengths <span class="small">(examples)</span></h2>
+      <p class="small">These lengths are examples. They are what appears in the records-system lines the front desk enters.</p>
+      <div class="two">
+        <div class="field"><label for="ev">An eval <span class="hint">Example</span></label><select id="ev"><option>45 minutes</option><option selected>60 minutes</option><option>90 minutes</option></select></div>
+        <div class="field"><label for="fu">A follow-up visit <span class="hint">Example</span></label><select id="fu"><option>30 minutes</option><option selected>45 minutes</option><option>60 minutes</option></select></div>
+      </div>
+
+      <h2>What counts as a late cancel</h2>
+      <p class="small">This line is each clinic's own. This clinic starts from a default of 24 hours.</p>
+      <div class="field"><label for="late">A visit canceled less than this long before it starts is a late cancel</label>
+        <select id="late"><option>12 hours</option><option selected>24 hours (the default)</option><option>48 hours</option></select></div>
+      <div class="box warn">
+        <span class="label">Check the line against your week</span>
+        <p>A visit on Monday at 8:00 AM with a 24-hour line means the last time to cancel in time is <b>Sunday at 8:00 AM</b>, when the clinic is closed. The line only works if the time of the cancellation is recorded, so a patient who leaves a voicemail on Sunday needs the desk to enter the time of the call.</p>
+      </div>
+      <p class="small">A patient who does not come and has not canceled is a no-show. The two are counted apart on the <a href="j5-3-counts.html">No-shows and late cancels</a> page.</p>
+      <div class="undecided"><strong>Not decided yet</strong> Where a clinic draws the line, and whether the product should record it, charge for it or only count it (open question 7: no-shows and late cancels). This picture only counts. Nothing is ever charged and no text ever mentions a fee.</div>
+    </div>
+
+    <div>
+      <h2>What is fixed</h2>
+      <p class="locked">The order: your clinic name, the day and time, how to reply, your phone number, how to stop.</p>
+      <p class="locked">The reply words: C to confirm, N if you can't make it. The word "cancel" is not offered. Clinic Booking treats CANCEL as a request to stop texts.</p>
+      <p class="locked">STOP: always offered, and honored at once.</p>
+      <p class="locked">Left out of every text: the reason for the visit, a diagnosis, the therapist's specialty, the word "evaluation", insurance, and money. There is no free-text box, so no one can type anything else into a text.</p>
+      <p class="locked">Length: 160 characters or fewer. Your clinic name is limited so the text always fits.</p>
+    </div>
+  </div>
+
+  <h2>Preview</h2>
+  <div class="two">
+    <div>
+      <h3>The reminder, the afternoon before</h3>
+      <div class="lock" role="img" aria-label="A phone lock screen showing the reminder: Maple Street PT, visit Thu Jan 7 at 9:00 AM, reply C to confirm or N if you can't make it.">
+        <div class="clock">3:00</div>
+        <div class="date">Wednesday, January 6</div>
+        <div class="notif">
+          <div class="app"><span>MESSAGES</span><span>now</span></div>
+          <div class="from">(330) 555-0188</div>
+          <p class="prev msg">Maple Street PT: visit Thu Jan 7, 9:00 AM. Reply C to confirm or N if you can't make it. Questions: 330-555-0142. Reply STOP to opt out.</p>
+        </div>
+      </div>
+      <p class="chars">136 of 160 characters</p>
+    </div>
+    <div>
+      <h3>The confirmation, when the clinic confirms the visits</h3>
+      <div class="sms"><p class="msg">Maple Street PT: your visits are booked from Tue Jan 5, 9:00 AM. Forms: maplestpt.example/f/Xk7p2Qm9vB4nR8wZ Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+      <p class="chars">156 of 160 characters</p>
+      <h3>The answer to C</h3>
+      <div class="sms"><p class="msg">Maple Street PT: thanks, you're confirmed for Tue Jan 5, 9:00 AM. Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+      <p class="chars">113 of 160 characters</p>
+    </div>
+  </div>
+
+  <a class="btn primary" href="j5-3-counts.html">Save reminder wording</a>
+  <div class="review"><strong>For review before this is final.</strong> The texting wording follows the team's research on texting. It is to be reviewed again by an expert on texting law before it ships, and a lawyer confirms the consent wording.</div>
+</main>
+</div>
+</body>
+</html>

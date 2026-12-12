@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 1, step 3: your details and text consent</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 1 &middot; your details &middot; patient</span>
+  <a href="j1-4b-email-only.html">If she leaves the box unticked &rarr;</a>
+  <a href="j1-4-sent.html">Next: request sent &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>214 Maple Street, Suite 3, Maple Hollow, OH</small></header>
+  <main id="main">
+    <p class="progress-text">Step 3 of 3: about you</p>
+    <progress value="3" max="3" aria-label="Step 3 of 3"></progress>
+    <h1>Who is this for?</h1>
+
+    <div class="field"><label for="fn">First name</label><input id="fn" type="text" value="Maya" autocomplete="given-name"></div>
+    <div class="field"><label for="ln">Last name</label><input id="ln" type="text" value="Lindqvist" autocomplete="family-name"></div>
+    <div class="field"><label for="dob">Date of birth <span class="hint">Month, day, year</span></label><input id="dob" type="text" value="06/09/1988" inputmode="numeric"></div>
+    <div class="field"><label for="ph">Mobile phone</label><input id="ph" type="tel" value="330-555-0171" autocomplete="tel"></div>
+    <div class="field"><label for="em">Email</label><input id="em" type="email" value="maya.lindqvist@example.com" autocomplete="email"></div>
+
+    <details class="box">
+      <summary><b>Add your insurance now (optional)</b></summary>
+      <p class="hint">You can also do this later, with your forms. Adding it now means the front desk has it ready.</p>
+      <div class="field"><label for="ins">Insurance company</label><input id="ins" type="text" value="Lakeshore Mutual Health"></div>
+      <div class="field"><label for="mid">Member ID</label><input id="mid" type="text" value="LMH0004821"></div>
+      <div class="field"><label for="grp">Group number</label><input id="grp" type="text" value="0000417"></div>
+      <div class="field"><label for="sub">Policy holder</label><select id="sub"><option>Me</option><option>Someone else</option></select></div>
+    </details>
+
+    <div class="undecided"><strong>Not decided yet</strong> Whether the forms ask for insurance and a photo of the card at all (open question 8: what the intake forms hold). They are in this picture so the front-desk screens in journey 4 have something real to copy.</div>
+
+    <h2>Text messages</h2>
+    <div class="box">
+      <label class="choice"><input type="checkbox" id="consent"><span>
+        <b>Yes, send me text messages.</b>
+        Maple Street Physical Therapy will text me at the mobile number above, sent through Clinic Booking: booking confirmations, visit reminders, links to my forms, and replies to my messages. Usually 2 texts a week while you have visits, plus a short answer when you reply. Message and data rates may apply.
+        <span class="small hint">Reply STOP to stop texts at any time (QUIT, END, REVOKE, OPT OUT, CANCEL and UNSUBSCRIBE also work). Reply HELP for help. I do not have to agree to ask for visits. If I do not, I will get email only.
+        Terms and Privacy policy (links, not clickable in this mock-up).</span>
+      </span></label>
+    </div>
+    <p class="small"><b>The box is empty.</b> You choose whether to tick it.</p>
+    <div class="undecided"><strong>Not decided yet</strong> This wording is a draft from the team's research on texting. A lawyer writes the final words, including whether "usually 2 texts a week" describes how often a patient is texted well enough.</div>
+    <div class="undecided"><strong>Not decided yet</strong> Who sends the texts: Clinic Booking for every clinic, or each clinic under its own registration (open question 10). This screen is also the picture the phone companies ask for when texting is registered (who registers is not decided).</div>
+
+    <a class="btn primary" href="j1-4-sent.html">Send my request</a>
+    <a class="btn secondary" href="j1-2-run.html">Back</a>
+  </main>
+</div>
+</body>
+</html>

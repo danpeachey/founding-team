@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 5, unhappy path: no-shows and late cancels with nothing booked</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 5 &middot; unhappy path &middot; nothing booked yet</span>
+  <a href="j5-3-counts.html">Same page with visits in it &rarr;</a>
+  <a href="index.html#end">Finish: back to the tour &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Dana Okafor, PT, DPT, owner</p>
+  <p class="sidenote">This menu is the owner's only. Which roles see which menus is not decided yet.</p>
+  <h2>Owner</h2>
+  <ul>
+    <li><a href="j5-1-open-times.html">Open times</a></li>
+    <li><a href="j5-2-reminders.html">Reminder wording</a></li>
+    <li><a href="j5-3-counts.html" aria-current="page">No-shows and late cancels</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>No-shows and late cancels: December 2026</h1>
+    <p>As of Wednesday, December 9, 2026</p>
+  </div>
+
+  <div class="box info" role="region" aria-label="Nothing to count yet">
+    <span class="label">Nothing to count yet</span>
+    <h2>No visits have been marked in Clinic Booking</h2>
+    <p>This page counts visits that the front desk has marked here as <span class="chip done">Came</span>, <span class="chip stop">No-show</span> or <span class="chip no">Late cancel</span>. Nothing has been booked yet, so there is nothing to mark. The zeros below mean "not started", not "no one missed a visit".</p>
+    <p>It starts to fill in after the first visit that was booked here has taken place.</p>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><span class="n">0</span>Visits kept</div>
+    <div class="tile"><span class="n">0</span>No-shows<br><span class="small">Did not come, did not cancel</span></div>
+    <div class="tile"><span class="n">0</span>Late cancels<br><span class="small">Canceled less than 24 hours before</span></div>
+  </div>
+  <p>A no-show and a late cancel are counted apart and never added together.</p>
+
+  <table>
+    <caption>By visit number in the plan of care</caption>
+    <thead><tr><th scope="col">Visit</th><th scope="col">Kept</th><th scope="col">No-shows</th><th scope="col">Late cancels</th></tr></thead>
+    <tbody>
+      <tr><td colspan="4">No rows yet. A row appears when the first visit of that kind has been marked.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>To get something on this page</h2>
+  <ol class="plain-steps">
+    <li><span class="chip done">Done</span> <a href="j5-2-reminders.html">Set where the late-cancel line sits</a> (24 hours, for now).</li>
+    <li><span class="chip done">Done</span> <a href="j5-1-open-times.html">Open the times patients can ask for</a></li>
+    <li><span class="chip todo">To do</span> Get the first booking in: a patient asks online, or the front desk adds a phone booking.</li>
+    <li><span class="chip todo">To do</span> After each visit, mark it here. This is a second entry, after the records system.</li>
+  </ol>
+
+  <div class="box warn">
+    <span class="label">How these are made</span>
+    <p>These are counts of what the front desk marked here. A visit that is only in your records system, or that was never marked, is not counted.</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> Where the late-cancel line sits (open question 7: no-shows and late cancels), and how success is measured (open question 17). Counts only. When there is something to count this page does not compare against any earlier period and promises no result.</div>
+  <p><a class="btn primary small-btn" href="index.html#end">Finish: back to the tour</a></p>
+</main>
+</div>
+</body>
+</html>

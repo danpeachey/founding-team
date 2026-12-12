@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 1: ask for a run of visits</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="patient">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 1 &middot; how often &middot; patient</span>
+  <a href="j1-u-times-gone.html">If the times are gone &rarr;</a>
+  <a href="j1-3-details.html">Next: your details &rarr;</a>
+</nav>
+<div class="phone">
+  <header class="phone-head">Maple Street Physical Therapy<small>214 Maple Street, Suite 3, Maple Hollow, OH</small></header>
+  <main id="main">
+    <p class="progress-text">Step 2 of 3: how often</p>
+    <progress value="2" max="3" aria-label="Step 2 of 3"></progress>
+    <h1>Has your doctor told you how often to come?</h1>
+
+    <fieldset>
+      <legend class="visually-hidden">Has your doctor told you how often to come?</legend>
+      <label class="choice chosen"><input type="radio" name="doc" checked><span><b>Yes: twice a week for 6 weeks</b>This is what my doctor's referral says.</span></label>
+      <label class="choice"><input type="radio" name="doc"><span><b>Not sure yet: book my eval, and the clinic will set the rest with me</b>Choose this if your doctor said something different, or did not say. You then ask for your first visit only.</span></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Which days suit you best? <span class="hint">Tick all that suit you.</span></legend>
+      <label class="choice"><input type="checkbox"><span>Monday</span></label>
+      <label class="choice chosen"><input type="checkbox" checked><span>Tuesday</span></label>
+      <label class="choice"><input type="checkbox"><span>Wednesday</span></label>
+      <label class="choice chosen"><input type="checkbox" checked><span>Thursday</span></label>
+      <label class="choice"><input type="checkbox"><span>Friday</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>What time of day suits you best?</legend>
+      <label class="choice"><input type="radio" name="tod"><span>Early morning, before 9:00 AM</span></label>
+      <label class="choice chosen"><input type="radio" name="tod" checked><span>Around 9:00 AM</span></label>
+      <label class="choice"><input type="radio" name="tod"><span>Afternoon</span></label>
+    </fieldset>
+
+    <div class="box warn">
+      <span class="label">These visits are a request</span>
+      <p><b>Your therapist confirms your plan of care at your first visit, the evaluation. The dates below may change then.</b></p>
+      <p>You are not booked until the clinic confirms your visits. The clinic keeps its real schedule in its own records system. When you send this, the front desk checks your times against that schedule and then confirms your visits, or offers you other times.</p>
+    </div>
+
+    <h2>The visits you are asking for</h2>
+    <p>Your first visit, then twice a week for 6 weeks: 12 visits in all, all with Luis Ferreira, PT.</p>
+    <ol class="dates" aria-label="The 12 visits you are asking for">
+      <li><b>1</b> Tue Jan 5, 9:00 AM <span class="chip plain">First visit (eval)</span></li>
+      <li><b>2</b> Thu Jan 7, 9:00 AM</li>
+      <li><b>3</b> Tue Jan 12, 9:00 AM</li>
+      <li><b>4</b> Thu Jan 14, 9:00 AM</li>
+      <li><b>5</b> Tue Jan 19, 9:00 AM</li>
+      <li><b>6</b> Thu Jan 21, 9:00 AM</li>
+      <li><b>7</b> Tue Jan 26, 9:00 AM</li>
+      <li><b>8</b> Thu Jan 28, 9:00 AM</li>
+      <li><b>9</b> Tue Feb 2, 9:00 AM</li>
+      <li><b>10</b> Thu Feb 4, 9:00 AM</li>
+      <li><b>11</b> Tue Feb 9, 9:00 AM</li>
+      <li><b>12</b> Thu Feb 11, 9:00 AM</li>
+    </ol>
+
+    <div class="undecided"><strong>Not decided yet</strong> Whether patients ask for the whole run online, as drawn here, or only for the eval, with the front desk booking the rest after the eval. In a real clinic the therapist sets how often and for how long at the eval (open question 5: booking a run of visits; open question 4: whether the records system stays the schedule).</div>
+
+    <a class="btn primary" href="j1-3-details.html">Next</a>
+    <a class="btn secondary" href="j1-1-pick-time.html">Back</a>
+  </main>
+</div>
+</body>
+</html>

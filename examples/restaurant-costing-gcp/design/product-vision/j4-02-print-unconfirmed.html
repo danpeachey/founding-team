@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 4: print view, two dishes unconfirmed | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page. This is the paper version (A4 landscape): use your browser's print preview.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html">Deliveries</a><a href="j3-01-supplier.html">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html" aria-current="page">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 4, page 2 of 4</p>
+  <div class="btn-row no-print">
+    <button class="btn btn-primary no-print" type="button" onclick="window.print()">Print this page</button>
+    <a class="btn btn-quiet no-print" href="j4-01-matrix-unconfirmed.html">Back to the matrix</a>
+  </div>
+  <p class="small no-print">The grey frame below is the sheet of paper. In a real print the screen furniture disappears and only the sheet is printed. The mock-up mark stays on any printout. The sheet is the front of house copy: Mei Tanaka reads it, with no training in PrepLedger.</p>
+
+  <div class="sheet">
+    <div class="mockmark">MOCK-UP: not for use with customers</div>
+    <h1>Allergen information: Tidewell Kitchen</h1>
+    <p style="margin:.1rem 0;font-weight:700">Front of house copy</p>
+    <div class="meta">
+      <span>Printed: Thursday 10 December 2026, 09:30<br><span style="font-weight:400">If the date above is not today's, ask staff for the current sheet.</span></span>
+      <span>Waiting for a label check: Pennine Pantry Thick Mayonnaise (arrived Thursday 10 December)</span>
+    </div>
+    <div class="unclist">ASK THE CHEF before taking the order: allergens not fully known. Dishes: Beer-battered haddock, chips, tartare sauce; Prawn cocktail, Marie Rose sauce, brown bread. The label on a new mayonnaise has not been entered yet.</div>
+    <div class="speak">This shows what Tidewell Kitchen has entered. Please tell our staff about any allergy before you order.</div>
+
+    <table class="matrix">
+      <caption class="sr">Allergens in each dish, from what Tidewell Kitchen has entered</caption>
+      <colgroup><col style="width:19%"><col style="width:7.5%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:8.5%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"><col style="width:5.4%"></colgroup>
+      <thead><tr>
+        <th scope="col" class="dish">Dish</th>
+        <th scope="col"><span class="vh">Cereals containing gluten</span></th><th scope="col"><span class="vh">Crustaceans</span></th><th scope="col"><span class="vh">Eggs</span></th><th scope="col"><span class="vh">Fish</span></th><th scope="col"><span class="vh">Peanuts</span></th><th scope="col"><span class="vh">Soybeans</span></th><th scope="col"><span class="vh">Milk</span></th><th scope="col"><span class="vh">Nuts</span></th><th scope="col"><span class="vh">Celery</span></th><th scope="col"><span class="vh">Mustard</span></th><th scope="col"><span class="vh">Sesame seeds</span></th><th scope="col"><span class="vh">Sulphur dioxide and sulphites</span></th><th scope="col"><span class="vh">Lupin</span></th><th scope="col"><span class="vh">Molluscs</span></th>
+      </tr></thead>
+      <tbody>
+        <tr><th scope="row">Pan-roast hake, brown butter and capers, new potatoes</th><td></td><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Sticky toffee pudding, butterscotch sauce, vanilla ice cream</th><td class="yes">Wheat</td><td></td><td class="yes">Yes</td><td></td><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Leek and cheddar tart, dressed leaves, chutney</th><td class="yes">Wheat</td><td></td><td class="yes">Yes</td><td></td><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td class="yes">Yes</td><td></td><td class="yes">Yes</td><td></td><td></td></tr>
+        <tr class="unc-row"><th scope="row">Beer-battered haddock, chips, tartare sauce<span class="dishtag">? ASK THE CHEF before taking the order: allergens not fully known</span></th><td class="yes">Wheat, Barley</td><td class="unk">Not known</td><td class="old">Yes, old tub</td><td class="yes">Yes</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="yes">Yes</td><td class="unk">Not known</td><td class="unk">Not known</td></tr>
+        <tr class="unc-row"><th scope="row">Prawn cocktail, Marie Rose sauce, brown bread<span class="dishtag">? ASK THE CHEF before taking the order: allergens not fully known</span></th><td class="yes">Wheat, Barley</td><td class="yes">Yes</td><td class="old">Yes, old tub</td><td class="yes">Yes</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td><td class="unk">Not known</td></tr>
+        <tr><th scope="row">Mushrooms on sourdough, garlic butter</th><td class="yes">Wheat</td><td></td><td></td><td></td><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Roast squash, hazelnut and sage, goat's curd</th><td></td><td></td><td></td><td></td><td></td><td></td><td class="yes">Yes</td><td class="yes">Hazelnut</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><th scope="row">Chocolate and almond torte</th><td></td><td></td><td class="yes">Yes</td><td></td><td></td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Almond</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <section class="keybox" aria-labelledby="key-h">
+      <h2 id="key-h">Key</h2>
+      <div class="legend">
+        <span class="sw empty"></span><span>Empty cell: nothing has been entered for this allergen in this dish. That does not mean it is absent. Ask staff.</span>
+        <span class="sw yes">Yes / Wheat</span><span>Yes / Wheat: entered for this dish. The cell names the cereal or nut where there is one.</span>
+        <span class="sw old">Yes, old tub</span><span>Yes, old tub: entered for the old mayonnaise only. The new one has not been entered, so this may be wrong.</span>
+        <span class="sw unk">Not known</span><span>Not known. It could be in the dish. Ask the chef.</span>
+      </div>
+    </section>
+    <p class="foot">Nuts means tree nuts, and the cell names the nut; peanuts have their own column. Celery includes celeriac. Sulphur dioxide and sulphites are shown above 10 mg/kg or 10 mg/litre. Printed from PrepLedger on Thursday 10 December 2026, 09:30. Anything changed after this time is not on this sheet.<br>
+    MOCK-UP: not for use with customers. Team guesses on this sheet (not yet agreed with Tom): restaurant name, date and time on the printout; the "tell our staff" line; the 14 column names; the marks and the wording of the marks; the notes on nuts, celery and sulphites; the "If the date above is not today's" line.</p>
+  </div>
+  <div class="btn-row no-print"><a class="btn btn-primary btn-big no-print" href="j4-03-matrix-confirmed.html">Next: after the label is entered</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 4: allergen matrix</span><a class="btn btn-tour" href="j4-03-matrix-confirmed.html">Next step</a></div>
+</body>
+</html>

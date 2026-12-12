@@ -1,0 +1,220 @@
+/* Clinic Booking product-vision mock board. One shared stylesheet. No fonts, images or scripts fetched from anywhere. */
+:root{
+  --ink:#1b1f23; --muted:#43505b; --bg:#f3f0ea; --card:#ffffff; --line:#79848f; --soft:#d6dade;
+  --brand:#0b5560; --brand-dark:#073a42; --focus:#ffbf47;
+  --ok-bg:#e4f3e7; --ok-line:#1d6b2f;
+  --warn-bg:#fff3d1; --warn-line:#7a5200;
+  --bad-bg:#fde8e6; --bad-line:#9b1c12;
+  --info-bg:#e5eff7; --info-line:#1c4f7a;
+}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:1.05rem}
+h1{font-size:1.5rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:1.5rem 0 .5rem}
+h3{font-size:1.05rem;margin:1rem 0 .25rem}
+p{margin:.4rem 0 .8rem}
+a{color:var(--brand-dark);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{
+  outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+small,.small{font-size:.92rem}
+.muted{color:var(--muted)}
+
+/* Banner and tour bar: on every page */
+.mock-banner{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;padding:8px 14px;font-weight:600;font-size:.95rem}
+.mock-banner .tag{display:inline-block;border:2px solid #fff;padding:0 6px;margin-right:8px;letter-spacing:.06em;font-size:.85rem}
+.tour{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center;background:#fff;border-bottom:2px solid var(--ink);padding:8px 14px;font-size:.95rem}
+.tour a{font-weight:700;padding:8px 4px;display:inline-block;min-height:44px}
+.tour .where{color:var(--muted)}
+
+/* Patient side: phone-width frame */
+body.patient{background:#dcd7ce}
+/* Fluid at every width from 320px up. Nothing is clipped: no overflow:hidden on the frame (the head carries its own rounded corners). */
+.phone{width:100%;max-width:390px;margin:18px auto 40px;background:#fff;border:3px solid var(--ink);border-radius:28px;min-height:620px}
+.phone-head{background:var(--brand);color:#fff;padding:12px 16px;font-weight:700;font-size:1.05rem;border-radius:25px 25px 0 0}
+.phone-head small{display:block;font-weight:400}
+.phone main{padding:16px}
+.phone .btn{margin:10px 0}
+/* Long words, links and addresses wrap instead of widening the page */
+body.patient,.phone,.sms,.lock{overflow-wrap:anywhere}
+.phone *{min-width:0}
+.phone .dates li b{min-width:2.5ch}
+.phone img,.phone svg,.phone video{max-width:100%;height:auto}
+@media (max-width:480px){
+  .phone{margin:0;border:0;border-radius:0;max-width:none;min-height:0}
+  .phone-head{border-radius:0}
+  /* tour bar: one link per line, full width, at least 44px tall, so "Next" is always visible */
+  body.patient .tour{display:block;padding:8px 12px}
+  body.patient .tour a,body.patient .tour .where{display:block;width:100%;min-height:44px;padding:10px 4px}
+  body.patient .tour .where{min-height:0;padding:4px}
+}
+
+/* Buttons: large touch targets. One primary per screen. */
+.btn{display:block;max-width:100%;white-space:normal;overflow-wrap:anywhere;min-height:52px;padding:12px 16px;font-size:1.1rem;font-weight:700;text-align:center;text-decoration:none;
+  border-radius:10px;border:2px solid var(--brand);background:#fff;color:var(--brand-dark);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.small-btn{min-height:44px;padding:8px 12px;font-size:1rem;display:inline-block}
+.btn.wide{width:100%}
+
+/* Forms */
+fieldset{border:0;margin:0 0 16px;padding:0;min-width:0;max-width:100%}
+legend{font-weight:700;padding:0;margin-bottom:6px;max-width:100%}
+label{font-weight:700;display:block;margin-bottom:4px}
+.field{margin:0 0 16px}
+.hint{color:var(--muted);font-size:.95rem;font-weight:400;display:block}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{
+  width:100%;max-width:100%;min-width:0;min-height:48px;font-size:1.05rem;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-family:inherit}
+textarea{min-height:96px}
+.choice{display:flex;gap:12px;align-items:flex-start;padding:12px;border:2px solid var(--line);border-radius:10px;margin:0 0 8px;min-height:52px;font-weight:400;cursor:pointer;background:#fff}
+.choice input{width:28px;height:28px;flex:none;margin:0}
+.choice span{flex:1 1 0;min-width:0}
+.choice b{display:block}
+.choice.chosen{border-width:3px;border-color:var(--brand-dark);background:#eef6f7}
+.choice.chosen::after{content:"Chosen";margin-left:auto;font-weight:700;font-size:.85rem;border:2px solid var(--brand-dark);border-radius:6px;padding:0 6px;flex:none}
+/* Patient pages: checkbox/radio in a narrow column, the "Chosen" badge on its own line above the text, so it never squeezes the label */
+.phone .choice{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:12px;row-gap:0;width:100%;max-width:100%}
+.phone .choice input{grid-column:1;grid-row:1 / span 2;align-self:start}
+.phone .choice span{grid-column:2;grid-row:2}
+/* The space after \00a0 below ends the escape. Without it "C" (a hex digit) is read as part of it and the label shows "hosen". Do not remove. */
+.phone .choice.chosen::after{content:"\2713\00a0 Chosen";grid-column:2;grid-row:1;justify-self:start;margin:0 0 6px}
+.painrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.painrow label{position:relative;border:2px solid var(--line);border-radius:8px;text-align:center;padding:10px 0;font-weight:700;margin:0;min-height:48px}
+.painrow input{position:absolute;opacity:0}
+.painrow label.chosen{border-width:3px;border-color:var(--brand-dark);background:var(--brand);color:#fff}
+
+/* Progress */
+.progress-text{font-weight:700;margin:0 0 4px}
+progress{width:100%;height:14px;accent-color:var(--brand)}
+.saved{display:inline-block;border:2px solid var(--ok-line);background:var(--ok-bg);border-radius:6px;padding:2px 8px;font-weight:700;font-size:.92rem}
+.saved::before{content:"\2713\00a0"}
+
+/* Boxes */
+.box{border:2px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0;background:#fff}
+.box h2,.box h3{margin-top:0}
+.box.ok{background:var(--ok-bg);border-color:var(--ok-line)}
+.box.warn{background:var(--warn-bg);border-color:var(--warn-line)}
+.box.bad{background:var(--bad-bg);border-color:var(--bad-line);border-width:3px}
+.box.info{background:var(--info-bg);border-color:var(--info-line)}
+.box .label{display:inline-block;font-weight:700;border:2px solid currentColor;border-radius:6px;padding:0 8px;margin-bottom:6px;font-size:.9rem}
+.box.bad .label::before{content:"\25B2\00a0"}
+.box.warn .label::before{content:"\25C6\00a0"}
+.box.ok .label::before{content:"\2713\00a0"}
+.box.info .label::before{content:"i\00a0\00a0"}
+
+/* "Not decided yet": the same small note everywhere */
+.undecided{border:2px dashed var(--ink);background:#fff;border-radius:8px;padding:8px 12px;margin:14px 0;font-size:.95rem}
+.undecided strong::before{content:"\25C7\00a0"}
+.undecided strong{display:inline-block;margin-right:4px}
+.placeholder{border:3px dashed var(--ink);background:repeating-linear-gradient(45deg,#fff,#fff 10px,#f1efe9 10px,#f1efe9 20px);padding:14px;margin:14px 0;border-radius:8px}
+.placeholder .label{font-weight:700;border:2px solid var(--ink);padding:0 8px;display:inline-block;margin-bottom:6px;background:#fff}
+.estimate{border:2px solid var(--info-line);background:var(--info-bg);padding:8px 12px;border-radius:8px;font-size:.95rem;margin:12px 0}
+.estimate strong::before{content:"\2248\00a0"}
+.review{border:2px solid var(--ink);background:#fff;padding:8px 12px;border-radius:8px;font-size:.95rem;margin:12px 0}
+.review strong::before{content:"\25CE\00a0"}
+
+/* Status chips: always a symbol and a word, never color alone */
+.chip{display:inline-block;padding:1px 9px;border:2px solid var(--ink);border-radius:999px;font-weight:700;font-size:.9rem;white-space:nowrap;background:#fff}
+.chip.ok{background:var(--ok-bg);border-color:var(--ok-line)}
+.chip.ok::before{content:"\2713\00a0"}
+.chip.no{background:var(--bad-bg);border-color:var(--bad-line);border-style:solid}
+.chip.no::before{content:"\2715\00a0"}
+.chip.wait{background:#fff;border-style:dashed}
+.chip.wait::before{content:"?\00a0"}
+.chip.stop{background:var(--warn-bg);border-color:var(--warn-line);border-radius:4px;border-width:3px}
+.chip.stop::before{content:"\25A0\00a0"}
+.chip.todo{background:var(--warn-bg);border-color:var(--warn-line);border-radius:4px}
+.chip.todo::before{content:"\25B2\00a0"}
+.chip.done{background:var(--ok-bg);border-color:var(--ok-line)}
+.chip.done::before{content:"\25CF\00a0"}
+body.patient .chip{white-space:normal;max-width:100%;border-radius:14px}
+.chip.plain{border-color:var(--line);font-weight:400}
+.chip.here{background:var(--ok-bg);border-color:var(--ok-line);border-width:3px}
+.chip.here::before{content:"\25B8\00a0"}
+.chip.moved{background:var(--info-bg);border-color:var(--info-line);border-style:dashed}
+.chip.moved::before{content:"\2192\00a0"}
+.chip.intime{background:#fff;border-color:var(--ink);border-style:dotted;border-width:3px}
+.chip.intime::before{content:"\2212\00a0"}
+.nc{font-size:.85rem;font-weight:400;display:block}
+.sidenote{font-size:.85rem;color:#d3dde1;margin:0 0 12px}
+
+/* Text messages */
+.msg{margin:6px 0}
+.sms{background:#e6e6eb;border-radius:18px 18px 18px 4px;padding:12px 14px;margin:8px 0}
+.sms.out{background:#c9e7d0;border-radius:18px 18px 4px 18px;margin-left:36px}
+.sms .msg{margin:0}
+.chars{font-size:.88rem;color:var(--muted);margin:2px 0 10px}
+.lock{background:linear-gradient(#27405a,#0f1d2b);color:#fff;border-radius:22px;padding:16px 12px 14px;margin:12px 0}
+.lock .clock{text-align:center;font-size:2.6rem;font-weight:300;line-height:1.1}
+.lock .date{text-align:center;font-size:.95rem;margin-bottom:10px}
+.lock .notif{background:#f4f4f6;color:#111;border-radius:14px;padding:10px 12px}
+.lock .app{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;color:#333}
+.lock .app span{min-width:0}
+.lock .from{font-weight:700;margin:2px 0}
+.lock .prev{margin:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;font-size:.98rem}
+.lockcap{font-size:.92rem;color:var(--muted)}
+
+/* Lists of dates */
+.dates{padding-left:0;list-style:none;margin:8px 0}
+.dates li{display:flex;flex-wrap:wrap;gap:2px 10px;min-width:0;padding:6px 0;border-bottom:1px solid var(--soft)}
+.dates li b{min-width:5.5ch}
+ol.plain-steps{padding-left:1.3rem}
+ol.plain-steps li{margin:.4rem 0}
+.timelist{list-style:none;padding:0;margin:0}
+.timelist li{padding:10px 0;border-bottom:1px solid var(--soft)}
+
+/* Clinic side: desk width, one navigation */
+body.desk .layout{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:calc(100vh - 100px)}
+nav.side{background:#17262c;color:#fff;padding:16px 12px}
+nav.side .who{font-size:.9rem;border:1px solid #9fb0b8;padding:8px;margin:0 0 12px}
+nav.side h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin:16px 0 4px;color:#d3dde1}
+nav.side ul{list-style:none;margin:0;padding:0}
+nav.side a{display:block;color:#fff;text-decoration:none;padding:10px 10px;margin:2px 0;border-left:6px solid transparent;min-height:44px}
+nav.side a:hover{background:#2a3d45}
+nav.side a[aria-current="page"]{background:#fff;color:#17262c;font-weight:700;border-left-color:var(--focus)}
+nav.side a[aria-current="page"]::before{content:"\25B6\00a0"}
+nav.side a:focus-visible{outline:3px solid var(--focus);box-shadow:none}
+body.desk main{padding:22px 28px 60px;max-width:1150px}
+.pagehead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.pagehead p{margin:0 0 6px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:2px solid var(--ink);background:#fff;border-radius:8px;padding:8px 12px}
+.tile .n{font-size:2rem;font-weight:700;line-height:1.1;display:block}
+.tile.alert{border-width:4px;border-style:double}
+table{border-collapse:collapse;width:100%;background:#fff}
+caption{text-align:left;font-weight:700;padding:6px 0}
+th,td{border-bottom:1px solid var(--soft);padding:9px 8px;text-align:left;vertical-align:top}
+thead th{border-bottom:2px solid var(--ink);font-size:.95rem}
+tbody th{font-weight:700}
+tr.flag td,tr.flag th{background:var(--bad-bg)}
+tr.flag th:first-child,tr.flag td:first-child{border-left:6px double var(--bad-line)}
+tr.soft td,tr.soft th{background:var(--warn-bg)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.two>*{min-width:0}
+.copyrow{display:grid;grid-template-columns:2rem 11rem 1fr auto;gap:8px 10px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--soft);background:#fff}
+.copyrow input[type=checkbox]{width:26px;height:26px}
+.copyrow code{font-size:1.05rem;background:#f1efe9;padding:2px 6px;border-radius:4px}
+.copyrow .nm{font-weight:700}
+.big-count{font-size:1.15rem;font-weight:700;border:3px solid var(--ink);padding:8px 12px;background:#fff;display:inline-block;margin:6px 0}
+.locked{background:#ecebe7;border:2px solid var(--line);padding:6px 10px;border-radius:6px}
+.locked::before{content:"Fixed: ";font-weight:700}
+.editable{border:2px solid var(--brand-dark);padding:6px 10px;border-radius:6px;background:#fff}
+.editable::before{content:"You can change: ";font-weight:700}
+.slotgrid td,.slotgrid th{text-align:center}
+.slotgrid label{display:flex;gap:6px;align-items:center;justify-content:center;font-weight:400;margin:0;min-height:44px}
+.slotgrid input{width:24px;height:24px}
+.toc{list-style:none;padding:0;margin:0}
+.journey{background:#fff;border:2px solid var(--ink);border-radius:10px;padding:14px 18px;margin:16px 0}
+.journey h2{margin-top:0}
+.journey .who-side{display:inline-block;border:2px solid var(--ink);border-radius:6px;padding:0 8px;font-size:.88rem;font-weight:700;margin-left:8px}
+.journey ul{padding-left:1.2rem}
+.journey .go{display:inline-block;margin:6px 10px 6px 0}
+body.tourpage main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+
+@media (max-width:900px){
+  body.desk .layout{grid-template-columns:1fr}
+  .copyrow{grid-template-columns:2rem 1fr}
+  .copyrow code,.copyrow .btn{grid-column:2}
+}

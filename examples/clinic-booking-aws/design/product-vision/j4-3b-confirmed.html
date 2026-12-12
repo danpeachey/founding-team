@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4: confirmed to Maya</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; confirmed to Maya &middot; front desk</span>
+  <a href="j4-4-phone-booking.html">Next: a booking taken by phone &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html" aria-current="page">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Confirmed to Maya Lindqvist</h1>
+    <p>Monday, December 14, 2026, 9:41 AM</p>
+  </div>
+
+  <div class="box ok">
+    <span class="label">Sent</span>
+    <p>All 11 things were ticked, and you pressed "Confirm to Maya". Her request is now confirmed here. <b>A sent text cannot be taken back.</b> If you find a mistake in what you entered, change the visit in both places (see <a href="j4-u-move-visit.html">move a visit</a>) and her reminders will carry the right time.</p>
+  </div>
+
+  <h2>What the desk sees now</h2>
+  <table>
+    <caption>Maya Lindqvist</caption>
+    <thead><tr><th scope="col">What</th><th scope="col">Status</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Request</th><td><span class="chip done">Confirmed</span> It has left Requests (0 waiting).</td></tr>
+      <tr><th scope="row">Visits</th><td>12 visits are now in Clinic Booking, and the reminders will go out the afternoon before each one. They are a request until the therapist confirms the plan of care at the eval.</td></tr>
+      <tr><th scope="row">Intake form</th><td><span class="chip todo">Form not done</span> It shows on Today as done or not done. 3 more things to do later: emergency contact (2 fields) and the form file.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What Maya gets</h2>
+  <p>One text, because she ticked the box for texts. If she had not, it would be an email with the same words.</p>
+  <div class="lock" role="img" aria-label="A phone lock screen showing the clinic's text: Maple Street PT, your visits are booked from Tue Jan 5 at 9:00 AM, with a link to forms.">
+    <div class="clock">9:41</div>
+    <div class="date">Monday, December 14</div>
+    <div class="notif">
+      <div class="app"><span>MESSAGES</span><span>now</span></div>
+      <div class="from">(330) 555-0188</div>
+      <p class="prev msg">Maple Street PT: your visits are booked from Tue Jan 5, 9:00 AM. Forms: maplestpt.example/f/Xk7p2Qm9vB4nR8wZ Questions: 330-555-0142. Reply STOP to opt out.</p>
+    </div>
+  </div>
+  <p class="chars">156 characters. A confirmation sent within a day of a visit replaces that visit's reminder. <a href="j1-4-sent.html">See Maya's side (a patient page).</a></p>
+
+  <p><a class="btn primary" href="j4-4-phone-booking.html">Next: a booking taken by phone</a></p>
+  <p><a class="btn secondary" href="j4-1-requests.html">Back to Requests</a></p>
+
+  <div class="undecided"><strong>Not decided yet</strong> Who sends the texts: Clinic Booking for every clinic or each clinic under its own registration (open question 10). The sending number shown depends on it.</div>
+</main>
+</div>
+</body>
+</html>

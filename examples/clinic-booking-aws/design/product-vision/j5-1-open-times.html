@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 5: times patients can ask for online</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 5 &middot; open times &middot; owner</span>
+  <a href="j5-u-empty-today.html">Unhappy path: nothing booked yet &rarr;</a>
+  <a href="j5-2-reminders.html">Next: reminder wording &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Dana Okafor, PT, DPT, owner</p>
+  <p class="sidenote">This menu is the owner's only. Which roles see which menus is not decided yet.</p>
+  <h2>Owner</h2>
+  <ul>
+    <li><a href="j5-1-open-times.html" aria-current="page">Open times</a></li>
+    <li><a href="j5-2-reminders.html">Reminder wording</a></li>
+    <li><a href="j5-3-counts.html">No-shows and late cancels</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Times patients can ask for online</h1>
+    <p>Set up &middot; Wednesday, December 9, 2026</p>
+  </div>
+  <p>Patients only ever see the times you open here. Clinic Booking never looks at your records system's schedule, so open only times you are happy to be asked for. You still say yes or no to every request.</p>
+
+  <table class="slotgrid">
+    <caption>Luis Ferreira, PT: each week. A ticked box means patients can ask for that time. The word in the box says the same.</caption>
+    <thead><tr><th scope="col">Start</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">8:00 AM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">9:00 AM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">10:00 AM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">1:00 PM</th>
+        <td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td></tr>
+      <tr><th scope="row">2:00 PM</th>
+        <td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+    </tbody>
+  </table>
+
+  <table class="slotgrid">
+    <caption>Dana Okafor, PT, DPT: each week. A ticked box means patients can ask for that time. The word in the box says the same.</caption>
+    <thead><tr><th scope="col">Start</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">8:00 AM</th>
+        <td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">9:00 AM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">10:00 AM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox" checked> Open</label></td><td><label><input type="checkbox" checked> Open</label></td></tr>
+      <tr><th scope="row">1:00 PM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+      <tr><th scope="row">2:00 PM</th>
+        <td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td><td><label><input type="checkbox"> Closed</label></td></tr>
+    </tbody>
+  </table>
+  <p class="small muted">The times patients see on the booking page, and the times on the front desk's Today screen, come from these two grids.</p>
+
+  <div class="two">
+    <div class="field"><label for="ahead">Earliest a patient can ask for <span class="hint">From today</span></label><select id="ahead"><option>Tomorrow</option><option selected>2 days ahead</option><option>1 week ahead</option></select></div>
+    <div class="field"><label for="far">Furthest ahead</label><select id="far"><option>4 weeks</option><option selected>8 weeks</option><option>12 weeks</option></select></div>
+  </div>
+
+  <a class="btn primary" href="j5-2-reminders.html">Save open times</a>
+  <p class="small">Your booking page for patients: maplestpt.example/book</p>
+
+  <div class="undecided"><strong>Not decided yet</strong> Which visits a patient can ask for online, and how the clinic's availability gets into the product (open question 6). Also whether the records system stays the schedule (open question 4: replace, sit beside or connect): because it does in this picture, these times are a list you keep here, and can fall out of step with the records system.</div>
+</main>
+</div>
+</body>
+</html>

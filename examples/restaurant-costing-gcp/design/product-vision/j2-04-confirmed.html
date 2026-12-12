@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 2: label entered | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html" aria-current="page">Deliveries</a><a href="j3-01-supplier.html">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 2, page 5 of 7</p>
+  <h1>Label entered for Pennine Pantry Thick Mayonnaise 5 L</h1>
+  <div class="note"><strong>Allergens entered from the label by Dani Okafor, Thursday 10 December 2026, 11:15</strong>From the label on the tub. Eggs, Mustard.
+    <div class="btn-row"><span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">Undo</button><span class="hint">Not clickable in this mock-up</span></span></div>
+    Undo puts these dishes back to unconfirmed. A sheet printed in between should be thrown away and printed again. It is available for the next few minutes. <span class="guess">Guess: not yet agreed with Tom</span> Undo being available for a few minutes.</div>
+
+  <div class="card">
+    <h2>What changes from the old product</h2>
+    <table class="data">
+      <thead><tr><th scope="col">Product</th><th scope="col">Label says</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Hartwell's Real Mayonnaise 5 L (old)</th><td>Eggs</td></tr>
+        <tr class="hl"><th scope="row">Pennine Pantry Thick Mayonnaise 5 L (new)</th><td><strong>Eggs, Mustard</strong></td></tr>
+      </tbody>
+    </table>
+    <p><strong>Mustard is new</strong> for the tartare sauce, the Marie Rose sauce and the two dishes.</p>
+  </div>
+
+  <h2>What changed</h2>
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Item</th><th scope="col">Before</th><th scope="col">Now</th><th scope="col">Allergens now recorded</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tartare sauce</th><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td><td>Allergens entered</td><td>Eggs, <strong>Mustard (new)</strong> (from the mayonnaise)</td></tr>
+      <tr><th scope="row">Marie Rose sauce</th><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td><td>Allergens entered</td><td>Eggs, <strong>Mustard (new)</strong> (from the mayonnaise)</td></tr>
+      <tr><th scope="row">Beer-battered haddock, chips, tartare sauce</th><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td><td>Allergens entered</td><td>Fish; Cereals containing gluten (Wheat, Barley); Eggs; <strong>Mustard (new)</strong>; Sulphur dioxide and sulphites</td></tr>
+      <tr><th scope="row">Prawn cocktail, Marie Rose sauce, brown bread</th><td><span class="flag flag-unc"><span aria-hidden="true">?</span> UNCONFIRMED</span></td><td>Allergens entered</td><td>Crustaceans; Cereals containing gluten (Wheat, Barley); Eggs; Fish; <strong>Mustard (new)</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">"Allergens entered" means every ingredient has allergens entered, from what the restaurant typed. It is not a check by PrepLedger.</p>
+  <p>The allergen matrix now shows Mustard on the haddock dish and the prawn cocktail. Anything printed before 11:15 on 10 December does not show it, and is marked on the matrix page as printed earlier.</p>
+
+  <div class="card">
+    <h2>The old tub, and the new one</h2>
+    <p><strong>While the old tub may still be in use, each dish shows the allergens of both products. Tell PrepLedger when the Hartwell's is finished, or when the usual product is back.</strong></p>
+    <p class="small">Here the old label's Eggs is already within the new label's Eggs and Mustard, so the dishes show Eggs and Mustard either way. The rule matters when the two labels differ the other way round.</p>
+    <div class="btn-row">
+      <span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">Old tub finished</button><span class="hint">Not clickable in this mock-up</span></span>
+      <span class="inert-wrap"><button type="button" class="btn btn-quiet inert" aria-disabled="true">Usual product is back</button><span class="hint">Not clickable in this mock-up</span></span>
+    </div>
+    <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> How a one-off swap ends: this whole rule, and the two buttons.</p>
+  </div>
+
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j2-05-deliveries.html">Next: what if nobody had marked it?</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 2: different brand</span><a class="btn btn-tour" href="j2-05-deliveries.html">Next step</a></div>
+</body>
+</html>

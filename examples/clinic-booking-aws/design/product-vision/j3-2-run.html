@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 3, step 2: a patient's run of visits</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 3 &middot; a patient's run &middot; front desk</span>
+  <a href="j3-3-therapist.html">Next: the therapist reads the form &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html" aria-current="page">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Maya Lindqvist: run of visits</h1>
+    <p>330-555-0171 &middot; texts: yes &middot; Luis Ferreira, PT &middot; Tuesdays and Thursdays 9:00 AM</p>
+  </div>
+  <p>The whole run in one place, not one appointment at a time. Shown as of Tuesday, January 5, 7:30 AM.</p>
+
+  <table>
+    <caption>12 visits, as she asked for them. Visit 1 is today's evaluation. The therapist confirms the plan of care at the eval, so visits 2 to 12 may change today.</caption>
+    <thead><tr><th scope="col">Visit</th><th scope="col">Day and time</th><th scope="col">Reminder</th><th scope="col">Status</th></tr></thead>
+    <tbody>
+      <tr class="soft"><th scope="row">1 of 12</th><td>Tue Jan 5, 9:00 AM (eval)</td><td>Sent Mon 3:00 PM. Reply C.</td><td><span class="chip ok">Confirmed</span> <b>today</b></td></tr>
+      <tr><th scope="row">2 of 12</th><td>Thu Jan 7, 9:00 AM</td><td>Sends Wed Jan 6, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">3 of 12</th><td>Tue Jan 12, 9:00 AM</td><td>Sends Mon Jan 11, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">4 of 12</th><td>Thu Jan 14, 9:00 AM</td><td>Sends Wed Jan 13, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">5 of 12</th><td>Tue Jan 19, 9:00 AM</td><td>Sends Mon Jan 18, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">6 of 12</th><td>Thu Jan 21, 9:00 AM</td><td>Sends Wed Jan 20, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">7 of 12</th><td>Tue Jan 26, 9:00 AM</td><td>Sends Mon Jan 25, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">8 of 12</th><td>Thu Jan 28, 9:00 AM</td><td>Sends Wed Jan 27, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">9 of 12</th><td>Tue Feb 2, 9:00 AM</td><td>Sends Mon Feb 1, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">10 of 12</th><td>Thu Feb 4, 9:00 AM</td><td>Sends Wed Feb 3, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">11 of 12</th><td>Tue Feb 9, 9:00 AM</td><td>Sends Mon Feb 8, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+      <tr><th scope="row">12 of 12</th><td>Thu Feb 11, 9:00 AM</td><td>Sends Wed Feb 10, afternoon</td><td><span class="chip plain">Coming up</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="box info">
+    <span class="label">How a visit is marked later</span>
+    <p>After a visit, you mark it here: <span class="chip done">Came</span>, <span class="chip stop">No-show</span> (did not come, did not cancel) or <span class="chip no">Late cancel</span> (canceled inside the notice period). A visit canceled before the notice period is <span class="chip intime">Canceled in time</span>, and one given another time is <span class="chip moved">Moved</span>. None of these is the same as another, and no-shows and late cancels are counted apart. Marking a visit here is a second entry: it is also done in your records system. For a 12-visit run that is up to 12 marks here.</p>
+  </div>
+  <p><a href="j4-u-move-visit.html">Maya phones to move a visit</a> &middot; <a href="j4-3-to-enter.html">How this run got into your records system</a> &middot; <a href="j4-u-plan-changed.html">If the therapist changes the plan at the eval</a></p>
+
+  <div class="undecided"><strong>Not decided yet</strong> Where the clinic draws the line between a late cancel and an ordinary cancel (open question 7: no-shows and late cancels). Each clinic sets its own line.</div>
+  <p><a class="btn primary small-btn" href="j3-3-therapist.html">Next: the therapist reads the form</a></p>
+</main>
+</div>
+</body>
+</html>

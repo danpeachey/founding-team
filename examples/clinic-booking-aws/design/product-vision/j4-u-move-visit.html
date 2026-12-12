@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4, unhappy path: a patient phones to move visit four</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; unhappy path &middot; move a visit &middot; front desk</span>
+  <a href="j4-5-changes.html">If you are interrupted after step 1: the waiting list &rarr;</a>
+  <a href="j4-u-move-done.html">Next: the change is done &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Move a visit: Maya Lindqvist, visit 4 of 12</h1>
+    <p>Wednesday, January 6, 9:14 AM &middot; Maya is on the phone</p>
+  </div>
+  <p>She cannot come on Thursday, January 14. She can come on Friday, January 15 at 9:00 AM. A moved visit is changed in <b>both</b> places.</p>
+
+  <ol class="plain-steps">
+    <li>
+      <b>In your records system:</b> move visit 4 from Thu Jan 14, 9:00 AM to Fri Jan 15, 9:00 AM.
+      <label class="choice"><input type="checkbox" checked><span>Done in the records system</span></label>
+    </li>
+    <li>
+      <b>Here, in Clinic Booking:</b> make the same change.
+      <div class="two">
+        <div class="field"><label for="old">Was</label><input id="old" type="text" value="Thu Jan 14, 9:00 AM (visit 4)"></div>
+        <div class="field"><label for="new">Now</label><input id="new" type="text" value="Fri Jan 15, 9:00 AM"></div>
+      </div>
+      <a class="btn primary" href="j4-u-move-done.html">Change it here too</a>
+    </li>
+  </ol>
+
+  <div class="box bad">
+    <span class="label">If you forget step 2</span>
+    <p>Clinic Booking does not know about your records system, so it cannot tell you the two have drifted apart. It will send the reminder for the <b>old</b> time. Maya would get this on Wed Jan 13 in the afternoon:</p>
+    <div class="sms"><p class="msg">Maple Street PT: visit Thu Jan 14, 9:00 AM. Reply C to confirm or N if you can't make it. Questions: 330-555-0142. Reply STOP to opt out.</p></div>
+    <p class="chars">137 characters</p>
+    <p>She may reply C to a visit that no longer exists, and turn up to a clinic that is not expecting her on Thursday. Or she may stay home on Friday because her text said Thursday.</p>
+  </div>
+
+  <div class="box info">
+    <span class="label">What the "changes to make here" list does and does not do</span>
+    <p>If you tick step 1 and are then interrupted, the change waits on <a href="j4-5-changes.html">Changes to make here</a> until you finish it. That only catches changes you began here. A change made only in the records system, with this page never opened, is invisible to Clinic Booking.</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> Whether the records system stays the schedule (open question 4: replace, sit beside or connect). With a connection to the records system this page would not exist. Nothing here compares the two systems.</div>
+  <div class="undecided"><strong>Not decided yet</strong> The reminder pattern (open question 9: reminders): the reminder goes out in the afternoon before, and the exact hour is a clinic setting. Also not decided: moving a visit sends the patient no message in this picture, and none is drawn. Maya is told on the phone.</div>
+</main>
+</div>
+</body>
+</html>

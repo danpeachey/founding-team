@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 4, unhappy path: the move is done in both places</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 4 &middot; unhappy path &middot; move done &middot; front desk</span>
+  <a href="j4-u-plan-changed.html">Next: the therapist changes the plan &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html" aria-current="page">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Changes to make here (1)</h1>
+    <p>Wednesday, January 6, 9:31 AM</p>
+  </div>
+
+  <div class="box ok">
+    <span class="label">Done</span>
+    <p><b>Maya Lindqvist, visit 4, is moved in both places.</b> Thu Jan 14, 9:00 AM is now Fri Jan 15, 9:00 AM in your records system (you did that) and here (just now). Her reminder will go out on Thu Jan 14 in the afternoon, for Friday. Maya is no longer waiting on this list.</p>
+  </div>
+
+  <table>
+    <caption>Still waiting for you, oldest first</caption>
+    <thead><tr><th scope="col">Patient</th><th scope="col">What you did in your records system</th><th scope="col">What goes wrong if it is left</th><th scope="col"><span class="visually-hidden">Action</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Tom Brandt<br><span class="chip stop">No-show</span></th><td>Visit 6, Tue Jan 5, 8:00 AM: you marked it a no-show there (did not come and did not cancel).</td><td>The visit is not counted as a no-show here, and the count on the owner's page is too low.</td><td><span class="btn secondary small-btn">Mark it here <span class="nc">(not clickable in this mock-up)</span></span></td></tr>
+    </tbody>
+  </table>
+
+  <table>
+    <caption>Done today</caption>
+    <thead><tr><th scope="col">Patient</th><th scope="col">What</th><th scope="col">Done</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Maya Lindqvist<br><span class="chip moved">Moved</span></th><td>Visit 4 moved from Thu Jan 14, 9:00 AM to Fri Jan 15, 9:00 AM</td><td><span class="chip done">Done in both places</span> 9:31 AM</td></tr>
+    </tbody>
+  </table>
+
+  <div class="undecided"><strong>Not decided yet</strong> Whether a patient whose visit is moved gets any message about it. None is drawn: Maya was told on the phone.</div>
+
+  <p><a class="btn primary" href="j4-u-plan-changed.html">Next: the therapist changes the plan at the eval</a></p>
+</main>
+</div>
+</body>
+</html>

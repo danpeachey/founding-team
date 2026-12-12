@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey 3: type what changed | PrepLedger mock-up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mock-banner">MOCK-UP. <span>Made-up data. Nothing works behind this page.</span></div>
+<header class="site">
+  <div class="top"><div class="brand">PrepLedger</div><div class="who">Tidewell Kitchen &middot; Dani Okafor</div></div>
+  <nav class="nav" aria-label="Main">
+    <a href="dishes.html">Dishes</a><a href="j2-05-deliveries.html">Deliveries</a><a href="j3-01-supplier.html" aria-current="page">Prices</a><a href="j3-04-this-week.html">This week</a><a href="j4-01-matrix-unconfirmed.html">Allergen matrix</a>
+  </nav>
+</header>
+<main class="wrap">
+  <p class="crumb">Journey 3, page 2 of 5</p>
+  <h1>Westmoor Foodservice: invoice dated 10 December</h1>
+  <p class="lead">Every line on the invoice is here, in invoice order, with last time's price filled in. Change the ones that moved.</p>
+
+  <div class="tablewrap">
+  <table class="data">
+    <thead><tr><th scope="col">Invoice line</th><th scope="col" class="n">Last price</th><th scope="col">Price before VAT, as on the invoice line</th></tr></thead>
+    <tbody>
+      <tr class="hl"><th scope="row">1. Unsalted butter, 10 kg case</th><td class="n num-sm">£60.00</td><td><label class="small" for="p1" style="margin:0">Price before VAT, as on the invoice line (£)</label><input id="p1" class="num-in" type="text" inputmode="decimal" value="72.00"> <span class="small">+20%: changed</span></td></tr>
+      <tr class="hl"><th scope="row">2. Double cream, 2 litres</th><td class="n num-sm">£6.00</td><td><label class="small" for="p2" style="margin:0">Price before VAT, as on the invoice line (£)</label><input id="p2" class="num-in" type="text" inputmode="decimal" value="0.60"> <span class="small">changed</span></td></tr>
+      <tr><th scope="row">3. Mature cheddar, 5 kg</th><td class="n num-sm">£47.50</td><td><label class="small" for="p3" style="margin:0">Price before VAT, as on the invoice line (£)</label><input id="p3" class="num-in" type="text" inputmode="decimal" value="47.50"> <span class="small">same as last time</span></td></tr>
+      <tr><th scope="row">4. Eggs, tray of 30</th><td class="n num-sm">£7.20</td><td><label class="small" for="p4" style="margin:0">Price before VAT, as on the invoice line (£)</label><input id="p4" class="num-in" type="text" inputmode="decimal" value="7.20"> <span class="small">same as last time</span></td></tr>
+      <tr class="hl"><th scope="row">5. Pennine Pantry Thick Mayonnaise 5 L <span class="small">(code WF-20977)</span><br><span class="flag flag-unc"><span aria-hidden="true">?</span> Swapped at the door</span></th><td class="n"><span class="small">No price yet for this product</span></td><td><label class="small" for="p5" style="margin:0">Price before VAT, as on the invoice line (£)</label><input id="p5" class="num-in" type="text" inputmode="decimal" value="14.50"></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">Last time's price is filled in on every line, so there is nothing to retype. Typing a case price where a kilo price belongs is caught on the next page.</p>
+
+  <div class="note note-unc">
+    <strong>The mayonnaise line is a different product</strong>
+    This is not Hartwell's Real Mayonnaise (WF-20418), the one in the recipes. Callum marked the swap at the door on 10 December, 07:40, and Dani entered its label from the tub at 11:15. <a href="j2-02-marked.html">See the swap</a>. The £14.50 is saved as the price of the new product only. It is not compared with the old product's price. Pennine Pantry has its own price. Dishes are costed on the product marked as in use. While the old tub may still be in use, each dish shows the allergens of both products (<a href="j2-04-confirmed.html">how that ends</a>). <span class="guess">Guess: not yet agreed with Tom</span> How a one-off swap ends.
+  </div>
+  <p class="guess-note"><span class="guess">Guess: not yet agreed with Tom</span> How a swapped product is priced and linked back to the swap marked at the door.</p>
+
+  <div class="note note-later">
+    <strong>Later idea, not available yet: photograph the invoice</strong>
+    One day you may be able to photograph the paper and have the prices read for you. Today you type, as above. <span class="guess">Guess: not yet agreed with Tom</span> Shown to ask whether it is wanted.
+  </div>
+
+  <div class="btn-row"><a class="btn btn-primary btn-big" href="j3-03-query.html">Save prices</a></div>
+</main>
+<div class="stepbar"><a class="btn btn-quiet" href="index.html">Back to the tour</a><span class="where">Journey 3: invoice and butter</span><a class="btn btn-tour" href="j3-03-query.html">Next step</a></div>
+</body>
+</html>

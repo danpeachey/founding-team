@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Clinic Booking: the tour of five journeys</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="tourpage">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<main id="main">
+  <h1>Clinic Booking: a clickable picture of the whole product</h1>
+  <p>This is a mock-up. Every patient, phone number, clinic and date on these pages is made up. Nothing is saved, sent or booked, and no button does real work. The pages are pictures you click through, so you can say "yes, that is it" or "no, my front desk would not do it that way".</p>
+
+  <div class="box info">
+    <span class="label">What you are looking at</span>
+    <ul>
+      <li><b>A picture</b> is a screen drawn the way we think it could look. Click through it. If you have to ask where something is, that is the finding we want.</li>
+      <li>There are three kinds of small note:
+        <ul>
+          <li><span class="undecided" style="display:inline-block;margin:0;padding:1px 8px"><strong>Not decided yet</strong></span> The picture shows one way, but the choice is not made. These notes are the questions for you and for the specialists.</li>
+          <li><span class="estimate" style="display:inline-block;margin:0;padding:1px 8px"><strong>Estimate</strong></span> A number the team worked out. It has not been checked with a clinic.</li>
+          <li><span class="box info" style="display:inline-block;margin:0;padding:1px 8px"><span class="label" style="margin:0">Made-up</span></span> A number or name invented to show the layout. It is not a result and not a promise of one.</li>
+        </ul>
+      </li>
+      <li><b>A box that says "For review before this is final"</b> is something that must be looked at (privacy, security, the trade's words, texting) before it is built. <b>A striped box that says "PLACEHOLDER"</b> stands in for something not designed yet.</li>
+      <li><b>Buttons and links that do nothing</b> are marked "(not clickable in this mock-up)". If a button is not marked, it takes you to another page.</li>
+      <li><b>The records system stays the schedule</b> in these pictures. That is the arrangement chosen for this mock-up so you can see it honestly. It is not a settled decision.</li>
+      <li><b>Journey 4 shows everything typed twice, on purpose.</b> You asked to see it honestly. The records system stays the schedule, so the front desk copies each booking across. The page counts what is typed twice, every number is marked as an estimate, and it adds up a made-up day. Nothing here claims it saves time.</li>
+      <li><b>The journeys sit on different made-up dates.</b> Journey 1: Maya asks on Sat Dec 12, 2026. Journey 2: Mon Jan 4, 2027, the evening before her eval. Journey 3: Tue Jan 5, 2027, 7:30 AM, the morning of her eval. Journey 4: Mon Dec 14, 2026 (the request is entered), then Wed Jan 6, 2027 (a visit is moved) and Tue Jan 5 (the plan changes at the eval). Journey 5: Wed Dec 9, 2026 for set-up, and Feb 1, 2027 for the counts. So a date may jump when you go from one journey to the next.</li>
+      <li>Patient pages are drawn at phone width. Clinic pages are drawn at desk width, with one menu down the left, showing only the pages for the person in the story.</li>
+    </ul>
+  </div>
+
+  <p class="small muted">Start at journey 1 and use "Next" at the top of each page, or open any journey below. Every page has a "Back to the tour" link at the top left.</p>
+
+  <section class="journey" aria-labelledby="j1">
+    <h2 id="j1">Journey 1: a patient asks for a run of visits <span class="who-side">Patient, on her phone</span></h2>
+    <p>Maya, a new patient, picks a first visit, says her doctor told her twice a week for six weeks, and sees the one text she will get. It is a request: the therapist sets her plan of care at the eval, and nothing is booked until the clinic confirms.</p>
+    <p><a class="btn primary small-btn go" href="j1-1-pick-time.html">Start journey 1</a></p>
+    <ul>
+      <li>Unhappy path: <a href="j1-u-times-gone.html">the times she wanted are gone</a></li>
+      <li>Side path: <a href="j1-4b-email-only.html">she leaves the text box unticked, so she gets email only</a></li>
+      <li>Also: <a href="j1-5-texts.html">every text she can get, with character counts</a></li>
+    </ul>
+  </section>
+
+  <section class="journey" aria-labelledby="j2">
+    <h2 id="j2">Journey 2: a patient finishes the intake form <span class="who-side">Patient, on her phone</span></h2>
+    <p>The night before her first visit, Maya opens the link from the text and fills in her forms in five short steps. Her answers are saved as she goes. How she proves it is her is a labelled placeholder, because it is not decided.</p>
+    <p><a class="btn primary small-btn go" href="j2-0-link-gate.html">Start journey 2</a></p>
+    <ul>
+      <li>Unhappy path: <a href="j2-u-come-back.html">she stops halfway and comes back hours later to the same place</a></li>
+      <li>Unhappy path: <a href="j2-u-not-saved.html">a step cannot be saved (no signal)</a></li>
+      <li>Unhappy path: <a href="j2-u-visit-changed.html">the link is for a visit that was moved or canceled</a></li>
+    </ul>
+  </section>
+
+  <section class="journey" aria-labelledby="j3">
+    <h2 id="j3">Journey 3: the front desk's morning <span class="who-side">Front desk and therapist, at a desk</span></h2>
+    <p>Renee opens Today at 7:30. She sees who replied C, who replied N, who has not answered, whose form is not done and which times are still open for online requests. She can see a whole run of visits at once, and the therapist reads a finished form before the eval.</p>
+    <p><a class="btn primary small-btn go" href="j3-1-today.html">Start journey 3</a></p>
+    <ul>
+      <li>Then: <a href="j3-2-run.html">a patient's run of visits</a> and <a href="j3-3-therapist.html">the therapist reads the form</a></li>
+      <li>Unhappy path: <a href="j3-u-stopped.html">a patient replied "cancel", so texts stopped and the visit is NOT changed (and one patient who replied STOP)</a></li>
+    </ul>
+  </section>
+
+  <section class="journey" aria-labelledby="j4">
+    <h2 id="j4">Journey 4: the front desk copies a booking across <span class="who-side">Front desk, at a desk</span></h2>
+    <p>An online request arrives. Renee accepts it and works down a "to enter" list for her records system, which stays the schedule. This is where you see everything that is typed twice.</p>
+    <p><b>Shown as it is:</b> Priya judged the copying too much to last (2026-12-12). It is the thing to test with real clinics before the front desk side is built.</p>
+    <p><a class="btn primary small-btn go" href="j4-1-requests.html">Start journey 4</a></p>
+    <ul>
+      <li>Steps: <a href="j4-2-review.html">look at the request</a>, <a href="j4-3-to-enter.html">the to enter list and the full count of what is typed twice</a>, <a href="j4-3b-confirmed.html">what the desk sees after "Confirm to Maya"</a>, <a href="j4-4-phone-booking.html">a booking taken by phone</a> and <a href="j4-4b-saved.html">after saving it</a>, <a href="j4-5-changes.html">changes to make here</a></li>
+      <li>Unhappy path: <a href="j4-2b-offered.html">the desk offers other times</a></li>
+      <li>Unhappy path: <a href="j4-u-move-visit.html">a patient phones to move visit four, and the change has to be made in both places</a>, then <a href="j4-u-move-done.html">the done state</a></li>
+      <li>Unhappy path: <a href="j4-u-plan-changed.html">the therapist changes the plan at the eval, and the run changes in both places</a></li>
+    </ul>
+  </section>
+
+  <section class="journey" aria-labelledby="j5">
+    <h2 id="j5">Journey 5: the owner sets up and checks <span class="who-side">Owner, at a desk</span></h2>
+    <p>Dana, the owner, sets which times patients can ask for online, what the reminder says and where the late-cancel line sits, then looks at no-shows and late cancels as two separate counts.</p>
+    <p><a class="btn primary small-btn go" href="j5-1-open-times.html">Start journey 5</a></p>
+    <ul>
+      <li>Steps: <a href="j5-1-open-times.html">open times</a>, <a href="j5-2-reminders.html">reminder wording and clinic rules</a>, <a href="j5-3-counts.html">no-shows and late cancels</a></li>
+      <li>Unhappy path: nothing booked yet, <a href="j5-u-empty-today.html">the Today screen</a> and <a href="j5-u-empty-counts.html">the no-shows and late cancels page</a></li>
+    </ul>
+  </section>
+
+  <section class="journey" aria-labelledby="end">
+    <h2 id="end">The end of the tour</h2>
+    <p>That is the whole product as drawn. What we would like from you: where did you have to ask where something was; which screen worked "the records system's way" and not your front desk's; and is the copying in journey 4 something your old front desk would have put up with.</p>
+    <p class="small muted">Left out on purpose: the AI summary, billing, insurance checks, a price page, any connection to a records system, and any promised result. The team's notes on every page, the choices and what is still unsure are in <code>NOTES.md</code> in this folder.</p>
+    <p><a class="btn small-btn go" href="#main">Back to the top</a> <a class="btn primary small-btn go" href="j1-1-pick-time.html">Start again at journey 1</a></p>
+  </section>
+</main>
+</body>
+</html>

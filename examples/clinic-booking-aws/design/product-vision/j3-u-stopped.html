@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 3, unhappy path: a "cancel" reply and a STOP reply</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 3 &middot; unhappy path &middot; front desk</span>
+  <a href="j3-2-run.html">Rejoin: a patient's run of visits &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Renee Alvarado, front desk</p>
+  <p class="sidenote">This menu is the front desk's only. Which roles see which menus is not decided yet.</p>
+  <h2>Front desk</h2>
+  <ul>
+    <li><a href="j3-1-today.html">Today</a></li>
+    <li><a href="j3-2-run.html">A patient's run of visits</a></li>
+    <li><a href="j4-1-requests.html">Requests</a></li>
+    <li><a href="j4-3-to-enter.html">To enter list</a></li>
+    <li><a href="j4-5-changes.html">Changes to make here</a></li>
+    <li><a href="j4-4-phone-booking.html">Add a phone booking</a></li>
+    <li><a href="j3-u-stopped.html" aria-current="page">Texts stopped</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>Texts stopped (2)</h1>
+    <p>Tuesday, January 5, 7:30 AM</p>
+  </div>
+  <p>A patient who replies STOP, or one of the words CANCEL, QUIT, END, REVOKE, OPT OUT or UNSUBSCRIBE, gets no more texts from the clinic. Clinic Booking treats CANCEL as a request to stop texts. <b>Replying does not change a visit.</b></p>
+  <p class="small muted">What is kept of a reply: the keyword and the time it arrived. Nothing else the patient typed is kept or shown here.</p>
+
+  <div class="box bad" role="region" aria-label="Walter Pruitt replied cancel">
+    <span class="label">Walter Pruitt replied "cancel": call him</span>
+    <h2>Walter Pruitt, 330-555-0163</h2>
+    <ul class="timelist">
+      <li><b>Mon Jan 4, 3:00 PM</b> Reminder sent for Tue Jan 5, 11:00 AM.</li>
+      <li><b>Mon Jan 4, 4:52 PM</b> Reply keyword: <q>CANCEL</q></li>
+      <li><b>Mon Jan 4, 4:52 PM</b> Texts to him <b>stopped</b>. One text confirmed it. He will get no more texts.</li>
+    </ul>
+    <p><span class="chip stop">Texts stopped</span> <span class="chip todo">Visit NOT changed</span></p>
+    <p><b>His 11:00 AM visit today with Luis is still on the schedule.</b> The word "cancel" stops his texts. He may have meant the visit, or only the texts.</p>
+    <h3>What to do</h3>
+    <ol class="plain-steps">
+      <li><b>Call him now</b> and ask. Do not rely on the text.</li>
+      <li>If he is not coming: change the visit in your records system and then here, so it is marked as a late cancel or as canceled in time, as the clinic's line says. <a href="j4-u-move-visit.html">How to change a visit in both places</a></li>
+      <li>If he is coming: nothing to change. He gets no more texts, so remind him by phone.</li>
+    </ol>
+    <div class="field"><label for="outcome">How did the call go? <span class="hint">Pick one. There is no box for notes, on purpose.</span></label>
+      <select id="outcome"><option>Pick one</option><option>He is coming</option><option>He is not coming</option><option>I could not reach him</option></select></div>
+    <span class="btn secondary small-btn">Save the outcome <span class="nc">(not clickable in this mock-up)</span></span>
+  </div>
+
+  <div class="box warn" role="region" aria-label="Carla Nwosu replied STOP">
+    <span class="label">Carla Nwosu replied STOP: honored</span>
+    <h2>Carla Nwosu, 330-555-0158</h2>
+    <ul class="timelist">
+      <li><b>Mon Jan 4, 6:12 PM</b> Reply keyword: <q>STOP</q></li>
+      <li><b>Mon Jan 4, 6:12 PM</b> Texts to her <b>stopped at once</b>. One text confirmed it.</li>
+    </ul>
+    <p><span class="chip stop">Texts stopped</span> <span class="chip plain">Visit unchanged</span></p>
+    <p>Nothing is wrong and nothing is needed. Her 9:00 AM visit today with Dana is still on. She cannot be texted any more.</p>
+    <p class="small">Her texts go back on only after she agrees to them again, by texting START or by agreeing on a page, and the clinic records that. A person on the desk cannot turn them on alone.</p>
+  </div>
+
+  <div class="undecided"><strong>Not decided yet</strong> How a patient who stopped texts turns them on again. This picture says she must agree again (texts START, or agrees on a page) and that the agreement is recorded. That is not settled. Also not decided: whether a patient who stopped texts still gets email reminders (open question 9: reminders).</div>
+  <div class="undecided"><strong>Not decided yet</strong> Whether "cancel" should be treated as a stop word at all, which a lawyer must confirm (open question 25: questions for a lawyer on texting).</div>
+  <div class="review"><strong>For review before this is final.</strong> This page shows patient names and phone numbers and a record of replies (keyword and time only), to the front desk only. How long the record is kept is a question for a professional on health privacy law, and the page is to be reviewed for privacy and security before it is built.</div>
+  <p><a class="btn primary small-btn" href="j3-2-run.html">Back to the journey: a patient's run of visits</a></p>
+</main>
+</div>
+</body>
+</html>

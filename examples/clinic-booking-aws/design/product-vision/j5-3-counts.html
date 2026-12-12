@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock-up. Journey 5: no-shows and late cancels</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="desk">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="mock-banner" role="note"><span class="tag">MOCK-UP</span> Made-up patients, nothing here works yet.</div>
+<nav class="tour" aria-label="Mock-up tour">
+  <a href="index.html">&larr; Back to the tour</a>
+  <span class="where">Journey 5 &middot; no-shows and late cancels &middot; owner</span>
+  <a href="j5-u-empty-counts.html">Unhappy path: nothing booked yet, the same page &rarr;</a>
+  <a href="index.html#end">Finish: back to the tour &rarr;</a>
+</nav>
+<div class="layout">
+<nav class="side" aria-label="Clinic Booking, clinic side">
+  <p class="who">Signed in (made-up): Dana Okafor, PT, DPT, owner</p>
+  <p class="sidenote">This menu is the owner's only. Which roles see which menus is not decided yet.</p>
+  <h2>Owner</h2>
+  <ul>
+    <li><a href="j5-1-open-times.html">Open times</a></li>
+    <li><a href="j5-2-reminders.html">Reminder wording</a></li>
+    <li><a href="j5-3-counts.html" aria-current="page">No-shows and late cancels</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <div class="pagehead">
+    <h1>No-shows and late cancels: January 2027</h1>
+    <p>As of Monday, February 1, 2027</p>
+  </div>
+  <div class="box info"><span class="label">Made-up numbers</span> These numbers are invented to show the layout. They are not a result and not a promise of one.</div>
+
+  <div class="tiles">
+    <div class="tile"><span class="n">131</span>Visits kept</div>
+    <div class="tile"><span class="n">7</span>No-shows<br><span class="small">Did not come, did not cancel</span></div>
+    <div class="tile"><span class="n">9</span>Late cancels<br><span class="small">Canceled less than 24 hours before</span></div>
+  </div>
+  <p>A no-show and a late cancel are counted apart and never added together. A visit canceled in time, or moved, is neither.</p>
+
+  <table>
+    <caption>By visit number in the plan of care</caption>
+    <thead><tr><th scope="col">Visit</th><th scope="col">Kept</th><th scope="col">No-shows</th><th scope="col">Late cancels</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1 (eval)</th><td>22</td><td>1</td><td>1</td></tr>
+      <tr><th scope="row">2</th><td>20</td><td>1</td><td>1</td></tr>
+      <tr><th scope="row">3</th><td>19</td><td>1</td><td>2</td></tr>
+      <tr><th scope="row">4</th><td>18</td><td>2</td><td>3</td></tr>
+      <tr><th scope="row">5 to 8</th><td>41</td><td>1</td><td>2</td></tr>
+      <tr><th scope="row">9 and later</th><td>11</td><td>1</td><td>0</td></tr>
+      <tr><th scope="row">Total</th><td>131</td><td>7</td><td>9</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box warn">
+    <span class="label">How these are made</span>
+    <p>These are counts of what the front desk marked here. A visit that was never marked is not counted. Marking a visit here is a second entry, after the records system. The 24-hour line only works if the time of each cancellation is recorded. See <a href="j4-5-changes.html">Changes to make here</a> (a front desk page).</p>
+  </div>
+  <div class="undecided"><strong>Not decided yet</strong> Where the late-cancel line sits (24 hours in this picture; each clinic sets its own) (open question 7: no-shows and late cancels), and how success is measured (open question 17). Counts only. This page does not compare against any earlier period and promises no result.</div>
+  <p><a class="btn primary small-btn" href="index.html#end">Finish: back to the tour</a></p>
+</main>
+</div>
+</body>
+</html>

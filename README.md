@@ -55,6 +55,15 @@ Then run it:
 
 If the command is not offered straight after installing, restart Claude Code once.
 
+To get a newer version later, run these two in a terminal, then restart Claude Code:
+
+```
+claude plugin marketplace update founding-team
+claude plugin update founding-team@founding-team
+```
+
+Updates are not picked up automatically unless you turn that on for this marketplace under `/plugin`.
+
 ## What happens when you run it
 
 1. **It reads your folder**, so it does not ask what it could have read.

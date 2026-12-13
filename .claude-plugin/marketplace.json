@@ -8,7 +8,16 @@
     {
       "name": "founding-team",
       "source": "./",
-      "description": "Interviews you about what you are building, then proposes and writes a team of specialist Claude Code agents and a plan-before-you-build workflow for your project. Then offers to take you from the idea to clickable mock-ups and a roadmap."
+      "description": "Interviews you about what you are building, then proposes and writes a team of specialist Claude Code agents and a plan-before-you-build workflow for your project. Then offers to take you from the idea to clickable mock-ups and a roadmap.",
+      "category": "productivity",
+      "tags": [
+        "agents",
+        "subagents",
+        "planning",
+        "founders",
+        "startup",
+        "product"
+      ]
     }
   ]
 }

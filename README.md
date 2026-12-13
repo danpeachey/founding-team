@@ -181,8 +181,10 @@ specific to your business, and that is where most of the value ends up.
 
 Two complete outputs, each from running the plugin against a made-up founder: first the set-up, then the
 kickoff six days later, with the founder's side of the conversation played by the author's Claude session.
-Each folder holds what the plugin wrote, plus `PROPOSAL.md`: what the founder was shown before the team
-was created, and what they were told at the end of the set-up. The products and founders are fictional.
+Each folder holds what the plugin wrote, plus two files that were added for this repository: `PROPOSAL.md`,
+which is what the founder was shown before the team was created and what they were told at the end of the
+set-up, and `USAGE.md`, which is how long the runs took and how much Claude usage they needed. The products
+and founders are fictional.
 
 The set-up files were not rewritten afterwards, apart from a handful of single-word corrections and four
 short additions made when the kickoff was added to the templates (the kickoff paragraph and roadmap row
@@ -193,8 +195,8 @@ for. To see the mock-ups, download the folder and open `design/product-vision/in
 
 | Example | Founder asked for | Look at |
 | :--- | :--- | :--- |
-| [`examples/clinic-booking-aws`](examples/clinic-booking-aws) | Booking and intake for small US physical therapy clinics, on AWS, with all the business advisors | [the proposal](examples/clinic-booking-aws/PROPOSAL.md), [the team guide](examples/clinic-booking-aws/TEAM.md), [the agents](examples/clinic-booking-aws/.claude/agents), [the mock-up write-up](examples/clinic-booking-aws/experiments/product-vision/README.md), [the roadmap](examples/clinic-booking-aws/requirements/roadmap.md) |
-| [`examples/restaurant-costing-gcp`](examples/restaurant-costing-gcp) | Recipe costing and allergen tracking for UK independent restaurants, on Google Cloud, build team only | [the proposal](examples/restaurant-costing-gcp/PROPOSAL.md), [the team guide](examples/restaurant-costing-gcp/TEAM.md), [the plan-feature skill](examples/restaurant-costing-gcp/.claude/skills/plan-feature/SKILL.md), [the mock-up write-up](examples/restaurant-costing-gcp/experiments/product-vision/README.md), [the roadmap](examples/restaurant-costing-gcp/requirements/roadmap.md) |
+| [`examples/clinic-booking-aws`](examples/clinic-booking-aws) | Booking and intake for small US physical therapy clinics, on AWS, with all the business advisors | [the proposal](examples/clinic-booking-aws/PROPOSAL.md), [the team guide](examples/clinic-booking-aws/TEAM.md), [the agents](examples/clinic-booking-aws/.claude/agents), [the mock-up write-up](examples/clinic-booking-aws/experiments/product-vision/README.md), [the roadmap](examples/clinic-booking-aws/requirements/roadmap.md), [what it used](examples/clinic-booking-aws/USAGE.md) |
+| [`examples/restaurant-costing-gcp`](examples/restaurant-costing-gcp) | Recipe costing and allergen tracking for UK independent restaurants, on Google Cloud, build team only | [the proposal](examples/restaurant-costing-gcp/PROPOSAL.md), [the team guide](examples/restaurant-costing-gcp/TEAM.md), [the plan-feature skill](examples/restaurant-costing-gcp/.claude/skills/plan-feature/SKILL.md), [the mock-up write-up](examples/restaurant-costing-gcp/experiments/product-vision/README.md), [the roadmap](examples/restaurant-costing-gcp/requirements/roadmap.md), [what it used](examples/restaurant-costing-gcp/USAGE.md) |
 
 The research in the examples was done on the date shown in each file and has not been reviewed by a
 professional. Treat it as an illustration of the output, not as advice about either industry.
@@ -212,6 +214,13 @@ expensive (architecture, security, standards, legal, strategy) use the stronger 
 faster one. In the proposal you can say "lower cost" to put the whole team on the faster model. Planning
 with several specialists uses more than a single chat; it is still far cheaper than building the wrong
 thing.
+
+For a sense of scale: the two examples took about an hour and a half each for the set-up and the kickoff
+together, and would have cost about $36 and $32 at Anthropic's published API prices. On a subscription the
+same usage counts against your plan's limits instead. Each example has a page with the full breakdown, and
+what it suggests about which model and effort level to run on:
+[clinic booking](examples/clinic-booking-aws/USAGE.md),
+[restaurant costing](examples/restaurant-costing-gcp/USAGE.md).
 
 **Can I trust what the specialists say about law and regulation?**
 Treat them as well-read colleagues, not licensed professionals. The legal and compliance agents are
